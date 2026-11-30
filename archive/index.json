@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-01",
+  "headline": {
+   "en": "The second day was bigger than the first. The KOSPI jumped 305.49pt (+6.21%) to 5,221.17, its first close above 5,200 since 13 Nov, with another buy sidecar at 12:16 KST, as foreigners bought ₩2.96tn of KOSPI stock on KRX data (₩3.17tn in Financial News' count) — the largest in about three months (News1). The money went to chips: SK hynix +11.44% to ₩1,237,000 and Samsung Electronics +7.04% to ₩191,700, together about 81% of foreign buying (News1). The trigger was policy again: stabilisation-fund payments started on 30 Nov and the FSC agreed to enlarge it, size undecided (Sisa Journal-e). The won rallied 13.1 to 1,324.8. The Kosdaq rose 27.56pt (+3.89%) to 736.55, a second close above 700 — but foreigners sold ₩87bn of it, and healthcare sat out: KOSPI pharma −0.2%, Kosdaq pharma +0.4% (Medicopharma). Wall Street extended its AI rebound (Nasdaq +1.45%), while the 10-year par yield held at 4.93%. One nail stays lit; the biotech gate stays shut because its foreign-buying leg failed.",
+   "kr": "이틀째 반등은 첫날보다 강했다. 코스피는 305.49p(6.21%) 급등한 5,221.17로 11/13 이후 처음 5,200선 위에서 마감했고, 12시 16분 매수 사이드카가 다시 발동됐다. 외국인은 KRX 기준 2조9,596억 원(파이낸셜뉴스 집계 3조1,736억 원)을 순매수해 약 3개월 만에 최대 규모를 기록했다(뉴스1). 돈은 반도체로 몰렸다. SK하이닉스 +11.44%(123만7,000원), 삼성전자 +7.04%(19만1,700원)로 두 종목이 외국인 순매수의 약 81%를 차지했다(뉴스1). 이번에도 방아쇠는 정책이었다. 11/30 증안펀드 출자금 납입이 시작됐고 금융위는 증액에 합의했다. 규모는 미정이다(시사저널e). 원/달러는 13.1원 급락한 1,324.8원. 코스닥은 27.56p(3.89%) 오른 736.55로 이틀 연속 700선 위에서 마감했지만 외국인은 870억 원을 팔았고, 헬스케어는 소외됐다. 코스피 제약 −0.2%, 코스닥 제약 +0.4%(메디코파마). 뉴욕은 AI 반등을 이어갔고(나스닥 +1.45%), 10년물 par 금리는 4.93%로 제자리. 3대 악재는 1개 점등 유지. 외국인 매수 조건이 무너져 바이오 게이트는 여전히 닫혀 있다."
+  },
+  "regime": {
+   "en": "TRANSITION — the policy-backed rally broadened into a foreign bid for Korean chips, but the 10-year is pinned near 4.93% and a December Fed hike is still priced; prices have turned, the cost of money has not",
+   "kr": "TRANSITION — 정책 랠리가 외국인의 국내 반도체 매수로 번졌지만, 미 10년물은 4.93% 부근에 묶여 있고 12월 연준 인상 기대도 그대로다. 가격은 돌아섰으나 돈의 값은 아직이다"
+  },
+  "nails": null
+ },
+ {
   "date": "2026-11-30",
   "headline": {
    "en": "Friday was the biggest Korean up-day of the drawdown. The KOSPI jumped 204.47pt (+4.34%) to 4,915.68 and the Kosdaq 53.28pt (+8.13%) to 708.99, back above 700 for the first time in 12 sessions, with a buy sidecar triggered (MTN; Market Economy). Foreigners bought about ₩1.13tn of KOSPI stock, the most since 7 Sep (Etoday), and about ₩0.30tn of the Kosdaq. The spark was policy, not data: expectations that the ₩10.76tn market-stabilisation fund will be enlarged and deployed — Citi sees ₩1–2tn going in as early as December (Hankyung). Healthcare led: 93 of 212 pharma, bio and device names rose 5% or more (Medipana), ABL Bio +26.52%, Sam Chun Dang +14.12%, Alteogen +9.40%, HLB +9.31%. Wall Street's half-day added a 1.60% S&P gain to cap a week in which the Nasdaq rose more than 6%, but the 10-year Treasury rose 9bp to 4.94%. The won firmed to 1,337.9. One nail is lit on both the data file and the latest prints; the biotech gate stays shut until 700 holds a second day.",

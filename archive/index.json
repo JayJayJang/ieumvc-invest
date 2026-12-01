@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-02",
+  "headline": {
+   "en": "Record exports, a fading KOSPI and a 10-year back above 5%. November exports hit $121.64bn (+100.2% y/y), with chips at $62.98bn (+264.9%) — more than half the total (Financial News). The KOSPI rose for a fourth day, +63.41pt (+1.21%) to 5,284.58, but gave back most of an intraday +3.29% as foreigners bought ₩957bn on KRX data (Daum), far less than Monday's ₩2.96tn. The Kosdaq slipped 4.83pt (−0.66%) to 731.72 even though foreigners bought ₩148.5bn of it; healthcare led the losers — Kosdaq pharma −2.0%, Kosdaq 150 healthcare −3.0% (Medicopharma). Overnight, Wall Street kept buying chips (Nasdaq +1.31%, SOX +4.71%), but a strong manufacturing survey pushed the 10-year back above 5% (5.052% per Blockmedia; the Treasury par figure is not confirmed) and mine strikes on three tankers in the Strait of Hormuz lifted Brent 4.81% to $94.79. One nail stays lit, the oil nail is now $1.23 from lighting, and the biotech gate stays closed.",
+   "kr": "수출은 사상 최대, 코스피는 상승폭 반납, 미 10년물은 다시 5%대. 11월 수출은 1,216억4,000만 달러(+100.2%)로 월간 최대치를 갈아치웠고, 반도체가 629억8,000만 달러(+264.9%)로 절반 넘게 차지했다(파이낸셜뉴스). 코스피는 63.41p(1.21%) 오른 5,284.58로 4거래일 연속 올랐지만, 장중 3.29%까지 뛰었다가 상승분 대부분을 토해냈다. 외국인 순매수는 KRX 기준 9,571억 원(다음 금융)으로 월요일 2조9,596억 원에 크게 못 미쳤다. 코스닥은 외국인이 1,485억 원을 샀는데도 4.83p(0.66%) 내린 731.72로 마감했고, 낙폭 상위는 헬스케어였다. 코스닥 제약 −2.0%, 코스닥150 헬스케어 −3.0%(메디코파마). 간밤 뉴욕은 반도체 매수를 이어갔지만(나스닥 +1.31%, 필라델피아 반도체 +4.71%), 제조업 지표 호조에 미 10년물이 다시 5%를 넘었고(블록미디어 5.052%, 재무부 par 금리는 미확인) 호르무즈 해협 유조선 3척 기뢰 피격에 브렌트유는 4.81% 급등한 $94.79. 3대 악재는 1개 점등 유지, 유가 지표는 점등까지 $1.23 남았다. 바이오 게이트는 닫힘 유지."
+  },
+  "regime": {
+   "en": "TRANSITION — tilting tighter: Korean prices are still rising on a record export print, but the US 10-year is back above 5%, oil jumped 5% on a Hormuz shock and a December Fed hike is almost fully priced; the cost of money is moving the wrong way",
+   "kr": "TRANSITION — 긴축 쪽으로 기울어짐. 국내 증시는 사상 최대 수출에 힘입어 오르고 있지만, 미 10년물은 다시 5%를 넘었고 유가는 호르무즈 변수로 5% 뛰었으며 12월 연준 인상은 사실상 가격에 반영됐다. 돈의 값이 거꾸로 가고 있다"
+  },
+  "nails": null
+ },
+ {
   "date": "2026-12-01",
   "headline": {
    "en": "The second day was bigger than the first. The KOSPI jumped 305.49pt (+6.21%) to 5,221.17, its first close above 5,200 since 13 Nov, with another buy sidecar at 12:16 KST, as foreigners bought ₩2.96tn of KOSPI stock on KRX data (₩3.17tn in Financial News' count) — the largest in about three months (News1). The money went to chips: SK hynix +11.44% to ₩1,237,000 and Samsung Electronics +7.04% to ₩191,700, together about 81% of foreign buying (News1). The trigger was policy again: stabilisation-fund payments started on 30 Nov and the FSC agreed to enlarge it, size undecided (Sisa Journal-e). The won rallied 13.1 to 1,324.8. The Kosdaq rose 27.56pt (+3.89%) to 736.55, a second close above 700 — but foreigners sold ₩87bn of it, and healthcare sat out: KOSPI pharma −0.2%, Kosdaq pharma +0.4% (Medicopharma). Wall Street extended its AI rebound (Nasdaq +1.45%), while the 10-year par yield held at 4.93%. One nail stays lit; the biotech gate stays shut because its foreign-buying leg failed.",

@@ -1,15 +1,11 @@
 {
- "as_of": "2026-12-04T06:42+09:00",
+ "as_of": "2026-12-04T20:11+09:00",
  "source": "Alpha Vantage \u2014 FRED 10Y CMT (daily), FX daily USD/KRW, EIA Brent (daily), end-of-day quotes; fetched by the workflow",
  "series": {
   "ust10y": {
    "label": "US 10Y Treasury yield",
    "unit": "%",
    "points": [
-    {
-     "date": "2025-11-17",
-     "value": 4.13
-    },
     {
      "date": "2025-11-18",
      "value": 4.12
@@ -1045,6 +1041,10 @@
     {
      "date": "2026-12-01",
      "value": 5.06
+    },
+    {
+     "date": "2026-12-02",
+     "value": 5.07
     }
    ]
   },
@@ -1052,10 +1052,6 @@
    "label": "USD/KRW",
    "unit": "KRW",
    "points": [
-    {
-     "date": "2026-07-16",
-     "value": 1479.37
-    },
     {
      "date": "2026-07-17",
      "value": 1487.44
@@ -1451,6 +1447,10 @@
     {
      "date": "2026-12-02",
      "value": 1325.26
+    },
+    {
+     "date": "2026-12-03",
+     "value": 1317.6
     }
    ]
   },

@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-07",
+  "headline": {
+   "en": "The AI trade broke on Friday, in Seoul first and New York after. A Wall Street Journal report that OpenAI is running about 20% below its internal fourth-quarter revenue target turned a strong KRX open into a rout: the KOSPI fell 276.72pt (−5.01%) to 5,241.55 and the Kosdaq 44.74pt (−5.92%) to 711.39, with sell sidecars on both boards and foreigners selling about ₩1.0tn of KOSPI stock (Daum; Newspim: ₩1.34tn). In New York, Nvidia fell 7.81% and then said after the close it will delay its 10-Q and has found a material weakness in internal controls; the SOX lost 6.40% and the Nasdaq 2.37%. November payrolls fell by 6,000 against +86,000 expected, pulling the 10-year down about 7bp to roughly 5.02%. XBI ended flat (−0.08%). One nail lit; the biotech gate stays closed into Wednesday's FOMC.",
+   "kr": "금요일 AI 랠리가 무너졌다. 서울이 먼저였고 뉴욕이 뒤따랐다. 오픈AI 매출이 4분기 내부 목표를 약 20% 밑돈다는 월스트리트저널 보도에 강하게 출발한 국내 증시가 급락으로 돌아섰다. 코스피는 276.72p(5.01%) 내린 5,241.55, 코스닥은 44.74p(5.92%) 내린 711.39로 마감했고, 두 시장 모두 매도 사이드카가 발동됐다. 외국인은 코스피에서 약 1조 원을 팔았다(다음 금융 기준, 뉴스핌 1조3,379억 원). 뉴욕에서는 엔비디아가 7.81% 급락한 데 이어 장 마감 후 분기보고서(10-Q) 제출 지연과 내부통제 중대 취약점을 공시했다. 필라델피아 반도체지수 −6.40%, 나스닥 −2.37%. 11월 비농업 고용은 예상(+8만6,000명)과 달리 6,000명 감소했고 10년물은 약 7bp 내린 5.02% 안팎. XBI는 보합(−0.08%). 3대 악재 1개 점등, 바이오 게이트는 수요일 FOMC까지 닫힘 유지."
+  },
+  "regime": {
+   "en": "TRANSITION — tilting tighter, now with a growth scare on top: the AI-capex story cracked and payrolls turned negative, but the 10-year is still about 5% and the Fed is still priced to hike on 9 Dec",
+   "kr": "TRANSITION — 긴축 쪽 기울기에 성장 우려가 겹쳤다. AI 설비투자 스토리에 금이 가고 고용이 마이너스로 돌아섰지만, 10년물은 여전히 5% 안팎이고 시장은 12/9 FOMC 인상을 그대로 반영하고 있다"
+  },
+  "nails": null
+ },
+ {
   "date": "2026-12-04",
   "headline": {
    "en": "The Kosdaq passed the test we set: a third day of foreign buying, and this time healthcare joined in. The KOSPI jumped 169.41pt (+3.17%) to 5,518.27, a sixth straight gain and its first close above 5,500 in a month, with foreigners and institutions both buying (Daum: +₩649.0bn and +₩689.6bn) while individuals sold ₩2.28tn. The Kosdaq rose 23.93pt (+3.27%) to 756.13, its first close above 750 since 29 Oct (Businesskorea), on a third day of foreign buying (+₩188.5bn), and Kosdaq pharma rose 2.1% (Medicopharma). The won firmed 4.9 to 1,321.3, its strongest close since October 2024. Overnight the Huang hearing cost Nvidia only 0.76% while the SOX rallied 3.90%; the S&P 500 inched up 0.06% and the Dow ended its seven-day run. Brent's February contract fell $2.39 to $92.94 on record US output, but the 10-year held at 5.08% ahead of tonight's payrolls. One nail lit; the gate stays closed until the rate test is passed.",

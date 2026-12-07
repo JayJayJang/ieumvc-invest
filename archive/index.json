@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-08",
+  "headline": {
+   "en": "The AI unwind ran a second day, more slowly. Seoul opened higher and faded: the KOSPI closed 17.61pt lower (−0.34%) at 5,223.94 after a +1.9% open, with foreigners selling another ₩594.6bn (Daum), and the Kosdaq slipped 0.58% to 707.27 as foreigners joined institutions on the sell side. In New York, Nvidia fell 5.72% for a second day ahead of a closed-door House Intelligence hearing on 10 Dec, Tesla lost 10.36% after its SpaceX merger talks collapsed, and the SOX fell 3.96%; the S&P 500 lost 1.02% and the Nasdaq 1.49%. This time biotech did not escape: XBI −1.76%. The 10-year was steady at 5.01% (Treasury par). One nail lit; the gate stays closed with the FOMC tomorrow and CPI on Thursday.",
+   "kr": "AI 디레버리징이 이틀째 이어졌다. 속도는 줄었다. 서울은 강하게 출발했다가 밀렸다. 코스피는 1.9% 상승 출발 뒤 17.61p(0.34%) 내린 5,223.94로 마감했고 외국인은 5,946억 원을 더 팔았다(다음 금융). 코스닥은 외국인까지 기관과 함께 매도에 가세하며 0.58% 내린 707.27. 뉴욕에서는 엔비디아가 12/10 하원 정보위 비공개 청문회를 앞두고 이틀째 5.72% 빠졌고, 테슬라는 스페이스X 합병 협상 결렬로 10.36% 급락, 필라델피아 반도체지수는 3.96% 내렸다. S&P 500 −1.02%, 나스닥 −1.49%. 이번엔 바이오도 비켜가지 못했다. XBI −1.76%. 10년물은 5.01%(재무부 par)로 제자리. 3대 악재 1개 점등, 내일 FOMC와 목요일 CPI를 앞두고 바이오 게이트는 닫힘 유지."
+  },
+  "regime": {
+   "en": "TRANSITION — tilting tighter with a growth scare on top: the AI unwind is now a two-day trend and spreading to biotech, while the 10-year holds at 5.01% and a 25bp hike is still priced for 9 Dec",
+   "kr": "TRANSITION — 긴축 쪽 기울기에 성장 우려가 겹친 상태. AI 디레버리징이 이틀째 추세가 되며 바이오로 번졌고, 10년물은 5.01%에 머물며 12/9 25bp 인상이 그대로 반영돼 있다"
+  },
+  "nails": null
+ },
+ {
   "date": "2026-12-07",
   "headline": {
    "en": "The AI trade broke on Friday, in Seoul first and New York after. A Wall Street Journal report that OpenAI is running about 20% below its internal fourth-quarter revenue target turned a strong KRX open into a rout: the KOSPI fell 276.72pt (−5.01%) to 5,241.55 and the Kosdaq 44.74pt (−5.92%) to 711.39, with sell sidecars on both boards and foreigners selling about ₩1.0tn of KOSPI stock (Daum; Newspim: ₩1.34tn). In New York, Nvidia fell 7.81% and then said after the close it will delay its 10-Q and has found a material weakness in internal controls; the SOX lost 6.40% and the Nasdaq 2.37%. November payrolls fell by 6,000 against +86,000 expected, pulling the 10-year down about 7bp to roughly 5.02%. XBI ended flat (−0.08%). One nail lit; the biotech gate stays closed into Wednesday's FOMC.",

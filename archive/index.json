@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-09",
+  "headline": {
+   "en": "A relief day, bought by locals. Seoul opened lower and closed at the high: the KOSPI rose 104.47pt (+2.00%) to 5,328.41 even as foreigners sold ₩1.06tn (Daum), and the Kosdaq jumped 3.15% to 729.53 on institutional buying while foreigners sold again. New York followed with a software-led bounce — S&P 500 +0.48%, Nasdaq +0.84% — but Nvidia slipped for a fifth session and XBI fell 2.49% on an up day. The 2-year rose 4bp to 4.83% and the 10-year held at 5.01% (Treasury par) as markets price a 25bp hike tonight. One nail lit; the gate stays closed into the FOMC and Thursday's CPI.",
+   "kr": "안도 랠리였고, 받친 건 국내 자금이었다. 서울은 약세로 출발해 고가로 마감했다. 코스피는 외국인이 1조579억 원을 팔았는데도(다음 금융) 104.47p(2.00%) 오른 5,328.41, 코스닥은 외국인 매도 속 기관 매수에 3.15% 급등한 729.53에 마감했다. 뉴욕은 소프트웨어주 주도로 반등했다(S&P 500 +0.48%, 나스닥 +0.84%). 다만 엔비디아는 5거래일 연속 밀렸고 XBI는 지수 상승일에 2.49% 빠졌다. 2년물은 4bp 오른 4.83%, 10년물은 5.01%(재무부 par)로 보합. 시장은 오늘 밤 25bp 인상을 반영하고 있다. 3대 악재 1개 점등, FOMC와 목요일 CPI를 앞두고 바이오 게이트는 닫힘 유지."
+  },
+  "regime": {
+   "en": "TRANSITION — tilting tighter, with a pre-FOMC relief bounce: equities steadied but foreigners kept selling Seoul, the 2-year rose to 4.83% and a 25bp hike is priced for tonight",
+   "kr": "TRANSITION — 긴축 쪽 기울기 속 FOMC 직전 안도 반등. 주가는 진정됐지만 외국인의 서울 매도는 이어졌고, 2년물은 4.83%로 올라 오늘 밤 25bp 인상이 반영돼 있다"
+  },
+  "nails": null
+ },
+ {
   "date": "2026-12-08",
   "headline": {
    "en": "The AI unwind ran a second day, more slowly. Seoul opened higher and faded: the KOSPI closed 17.61pt lower (−0.34%) at 5,223.94 after a +1.9% open, with foreigners selling another ₩594.6bn (Daum), and the Kosdaq slipped 0.58% to 707.27 as foreigners joined institutions on the sell side. In New York, Nvidia fell 5.72% for a second day ahead of a closed-door House Intelligence hearing on 10 Dec, Tesla lost 10.36% after its SpaceX merger talks collapsed, and the SOX fell 3.96%; the S&P 500 lost 1.02% and the Nasdaq 1.49%. This time biotech did not escape: XBI −1.76%. The 10-year was steady at 5.01% (Treasury par). One nail lit; the gate stays closed with the FOMC tomorrow and CPI on Thursday.",

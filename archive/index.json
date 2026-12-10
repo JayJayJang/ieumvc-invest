@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-11",
+  "headline": {
+   "en": "The bond market's argument lasted one day. November CPI came in as expected at 3.7%, but an AI-financing scare — Nscale pausing its Anthropic data-centre build while a Nvidia loan guarantee stalls — met a Fed now priced 75.8% for a January hike, and the S&P 500 fell 2.91% to 7,046.57, the Nasdaq 3.03% and the Dow 3.13%. Nvidia lost 5.46%. The 10-year did not rally into the selloff: 4.93% on Treasury par, +1bp — no bond cushion. Seoul had closed before it, up: the KOSPI rose 1.71% to 5,351.09 but foreigners sold a fifth session (−₩550.1bn, Daum), and the Kosdaq gained 1.26% to 733.78 with foreigners back as buyers. XBI fell 2.52%. One nail lit on the data file; the gate stays closed.",
+   "kr": "채권시장의 반론은 하루를 넘기지 못했다. 11월 CPI는 예상대로 3.7%였지만, 엔비디아 대출 보증 협상이 늘어지면서 엔스케일이 앤트로픽용 데이터센터 공사를 멈췄다는 AI 자금 조달 우려가 1월 인상 확률 75.8%로 올라선 연준 기대와 맞물렸다. S&P 500은 2.91% 내린 7,046.57, 나스닥 −3.03%, 다우 −3.13%. 엔비디아는 5.46% 밀렸다. 그런데 10년물은 급락장에서도 내려가지 않았다. 재무부 par 기준 4.93%(+1bp), 채권 완충이 없었다. 서울은 그 전에 상승으로 마감했다. 코스피는 1.71% 오른 5,351.09였지만 외국인은 닷새째 팔았고(−5,501억 원, 다음 금융), 코스닥은 외국인이 매수로 돌아서며 1.26% 오른 733.78. XBI는 2.52% 하락. 데이터 파일 기준 3대 악재 1개 점등, 바이오 게이트는 닫힘 유지."
+  },
+  "regime": {
+   "en": "TRANSITION — tilting toward contraction: a 3% equity drop on AI-credit stress with long yields flat, so stocks and bonds no longer hedge each other under a hiking Fed",
+   "kr": "TRANSITION — 수축 쪽으로 기우는 중. AI 신용 불안에 주식이 3% 빠졌는데 장기금리는 제자리였다. 인상 국면의 연준 아래서 주식과 채권이 서로를 헤지하지 못하고 있다"
+  },
+  "nails": null
+ },
+ {
   "date": "2026-12-10",
   "headline": {
    "en": "A hawkish hike, and the bond market bought it. The Fed raised rates 25bp to 4.00–4.25%, 12–0, and its median dot now sees 4.6% at end-2027 — two more hikes; Chair Warsh said financial conditions are still not restrictive. The S&P 500 fell as much as 1.4% and finished flat (+0.01%), the SOX rose 3.29% on Micron (+11.1%), and the 10-year fell 9bp to 4.92% (Treasury par) — back under 5%. Seoul had sold ahead of it: the KOSPI fell 1.27% to 5,260.88 on the year's lowest turnover as foreigners sold a fourth session (−₩912.6bn, Daum), and the Kosdaq slipped 0.67% to 724.63. One nail lit; the gate stays closed into tonight's CPI.",

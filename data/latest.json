@@ -1,15 +1,11 @@
 {
- "as_of": "2026-12-10T19:40+09:00",
+ "as_of": "2026-12-11T20:42+09:00",
  "source": "Alpha Vantage \u2014 FRED 10Y CMT (daily), FX daily USD/KRW, EIA Brent (daily), end-of-day quotes; fetched by the workflow",
  "series": {
   "ust10y": {
    "label": "US 10Y Treasury yield",
    "unit": "%",
    "points": [
-    {
-     "date": "2025-11-24",
-     "value": 4.04
-    },
     {
      "date": "2025-11-25",
      "value": 4.01
@@ -1045,6 +1041,10 @@
     {
      "date": "2026-12-08",
      "value": 5.01
+    },
+    {
+     "date": "2026-12-09",
+     "value": 4.92
     }
    ]
   },
@@ -1052,10 +1052,6 @@
    "label": "USD/KRW",
    "unit": "KRW",
    "points": [
-    {
-     "date": "2026-07-23",
-     "value": 1474.92
-    },
     {
      "date": "2026-07-24",
      "value": 1459.23
@@ -1451,6 +1447,10 @@
     {
      "date": "2026-12-09",
      "value": 1318.07
+    },
+    {
+     "date": "2026-12-10",
+     "value": 1328.65
     }
    ]
   },
@@ -2505,42 +2505,42 @@
   {
    "symbol": "SPY",
    "name": "S&P 500 (US beta)",
-   "price": 724.75,
-   "change_pct": 0.0538,
-   "prev_close": 724.36,
-   "day": "2026-12-09"
+   "price": 703.5,
+   "change_pct": -2.932,
+   "prev_close": 724.75,
+   "day": "2026-12-10"
   },
   {
    "symbol": "XBI",
    "name": "US biotech (XBI)",
-   "price": 160.52,
-   "change_pct": 1.8722,
-   "prev_close": 157.57,
-   "day": "2026-12-09"
+   "price": 156.48,
+   "change_pct": -2.5168,
+   "prev_close": 160.52,
+   "day": "2026-12-10"
   },
   {
    "symbol": "EWY",
    "name": "Korea (EWY, USD terms)",
-   "price": 150.86,
-   "change_pct": 2.955,
-   "prev_close": 146.53,
-   "day": "2026-12-09"
+   "price": 142.93,
+   "change_pct": -5.2565,
+   "prev_close": 150.86,
+   "day": "2026-12-10"
   },
   {
    "symbol": "TLT",
    "name": "Long Treasuries",
-   "price": 81.07,
-   "change_pct": 0.8584,
-   "prev_close": 80.38,
-   "day": "2026-12-09"
+   "price": 81.55,
+   "change_pct": 0.5921,
+   "prev_close": 81.07,
+   "day": "2026-12-10"
   },
   {
    "symbol": "UUP",
    "name": "US dollar index",
-   "price": 29.92,
-   "change_pct": -0.1002,
-   "prev_close": 29.95,
-   "day": "2026-12-09"
+   "price": 30.27,
+   "change_pct": 1.1698,
+   "prev_close": 29.92,
+   "day": "2026-12-10"
   }
  ]
 }

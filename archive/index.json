@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-14",
+  "headline": {
+   "en": "Seoul took Thursday's AI-credit shock in one session. The KOSPI fell 286.77pt (−5.36%) to 5,064.32 after a sell-side sidecar at 09:07, as foreigners sold ₩2.66tn on Daum's KRX count — a sixth straight session; the Kosdaq lost 3.53% to 707.88 and SK hynix 8.12%. Wall Street then steadied: the S&P 500 rose 0.28% to 7,066.17 and the Nasdaq 1.09% on a chip rebound (Broadcom +8.72%, Micron +6.62%), while Brent fell 6.00% to $84.77 and the 10-year eased 5bp to 4.88% on Treasury par. XBI was flat. On the latest figures no nail is lit — rates, the won and oil are all easier than 60 sessions ago — yet the Fed is still priced to hike in January. The gate stays closed.",
+   "kr": "서울이 목요일 미국발 AI 신용 충격을 하루 만에 받아냈다. 코스피는 오전 9시 7분 매도 사이드카가 걸린 끝에 286.77p(5.36%) 내린 5,064.32로 마감했고, 다음 금융 KRX 집계로 외국인은 2조6,599억 원을 팔아 6거래일 연속 순매도했다. 코스닥은 3.53% 내린 707.88, SK하이닉스는 8.12% 급락. 이후 월가는 진정됐다. 반도체 반등(브로드컴 +8.72%, 마이크론 +6.62%)에 S&P 500은 0.28% 오른 7,066.17, 나스닥은 1.09% 상승. 브렌트유는 6.00% 급락한 $84.77, 10년물은 재무부 par 기준 5bp 내린 4.88%. XBI는 보합. 최신 수치로는 3대 악재가 하나도 켜져 있지 않다. 금리·원화·유가 모두 60거래일 전보다 우호적이다. 그런데도 시장은 연준의 1월 인상을 반영하고 있다. 바이오 게이트는 닫힘 유지."
+  },
+  "regime": {
+   "en": "TRANSITION — a contraction shock in Seoul while the inputs eased: 10-year −5bp, Brent −6%, no nails lit; the Fed is the one input still tightening",
+   "kr": "TRANSITION — 서울은 수축형 충격을 맞았지만 변수들은 오히려 풀렸다. 10년물 −5bp, 브렌트 −6%, 3대 악재 점등 0개. 여전히 조이고 있는 변수는 연준 하나다"
+  },
+  "nails": null
+ },
+ {
   "date": "2026-12-11",
   "headline": {
    "en": "The bond market's argument lasted one day. November CPI came in as expected at 3.7%, but an AI-financing scare — Nscale pausing its Anthropic data-centre build while a Nvidia loan guarantee stalls — met a Fed now priced 75.8% for a January hike, and the S&P 500 fell 2.91% to 7,046.57, the Nasdaq 3.03% and the Dow 3.13%. Nvidia lost 5.46%. The 10-year did not rally into the selloff: 4.93% on Treasury par, +1bp — no bond cushion. Seoul had closed before it, up: the KOSPI rose 1.71% to 5,351.09 but foreigners sold a fifth session (−₩550.1bn, Daum), and the Kosdaq gained 1.26% to 733.78 with foreigners back as buyers. XBI fell 2.52%. One nail lit on the data file; the gate stays closed.",

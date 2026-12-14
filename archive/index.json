@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-15",
+  "headline": {
+   "en": "Seoul clawed back part of Friday's loss, then New York handed some of it back. The KOSPI rose 1.32% to 5,131.24 even as foreigners sold another ₩963.8bn, a seventh straight session; the Kosdaq jumped 3.71% to 734.17 on foreign and institutional buying, led by biotech — ABL Bio +22.52% on early breast-cancer data, Alteogen +8.42%, Samsung Biologics +5.04% to a 20-session high. Overnight the S&P 500 fell 1.15% to 6,984.58, back below 7,000, as AI-funding worries returned and bank stocks slid on cyber-attack fears; the SOX lost 3.07%. The 10-year eased 2bp to 4.86% on Treasury par, Brent held at $84.78 and a January hike is priced at 82.7%. No nail is lit. SK hynix's buyback ends today. The gate stays closed.",
+   "kr": "서울은 금요일 낙폭 일부를 되찾았고, 밤사이 뉴욕은 그 일부를 다시 내줬다. 코스피는 외국인이 7거래일 연속 9,638억 원을 더 팔았는데도 1.32% 오른 5,131.24로 마감했다. 코스닥은 외국인·기관 동반 매수에 3.71% 뛴 734.17. 바이오가 반등을 이끌었다. 에이비엘바이오는 유방암 초기 임상 데이터에 22.52% 급등했고, 알테오젠 +8.42%, 삼성바이오로직스는 5.04% 올라 20거래일 신고가. 밤사이 S&P 500은 AI 투자 자금 우려가 되살아나고 사이버 공격 우려에 은행주가 밀리며 1.15% 내린 6,984.58로 7,000선을 내줬다. 필라델피아 반도체지수는 −3.07%. 10년물은 재무부 par 기준 2bp 내린 4.86%, 브렌트유는 $84.78로 보합, 1월 인상 확률은 82.7%. 3대 악재 점등은 0개. SK하이닉스 자사주 매입은 오늘 끝난다. 바이오 게이트는 닫힘 유지."
+  },
+  "regime": {
+   "en": "TRANSITION — a relief bounce in Seoul met renewed AI-funding stress in New York; no nails lit, the Fed still the one input tightening (January hike 82.7%)",
+   "kr": "TRANSITION — 서울의 안도 반등이 뉴욕의 AI 자금 불안 재점화와 맞부딪혔다. 3대 악재 점등 0개, 조이는 변수는 여전히 연준 하나(1월 인상 확률 82.7%)"
+  },
+  "nails": null
+ },
+ {
   "date": "2026-12-14",
   "headline": {
    "en": "Seoul took Thursday's AI-credit shock in one session. The KOSPI fell 286.77pt (−5.36%) to 5,064.32 after a sell-side sidecar at 09:07, as foreigners sold ₩2.66tn on Daum's KRX count — a sixth straight session; the Kosdaq lost 3.53% to 707.88 and SK hynix 8.12%. Wall Street then steadied: the S&P 500 rose 0.28% to 7,066.17 and the Nasdaq 1.09% on a chip rebound (Broadcom +8.72%, Micron +6.62%), while Brent fell 6.00% to $84.77 and the 10-year eased 5bp to 4.88% on Treasury par. XBI was flat. On the latest figures no nail is lit — rates, the won and oil are all easier than 60 sessions ago — yet the Fed is still priced to hike in January. The gate stays closed.",

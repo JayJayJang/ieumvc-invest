@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-16",
+  "headline": {
+   "en": "The buyback's last day was the market's worst in four sessions. Foreigners sold ₩2.81tn of KOSPI stock, an eighth straight session, and the index fell 2.36% to 5,010.04 after touching 4,899.99; the won lost 22.1 to 1,344.4. Monday's healthcare bid reversed — Samsung Biologics −6.25%, Celltrion −5.08%, Yuhan −4.21% — while the Kosdaq edged up 0.86% to 740.52. Overnight a hot core PPI (+0.4% vs +0.2%) and a hawkish John Williams sent the Dow down 1.62%, erasing its 2026 gain, and the S&P 500 down 1.30% to 6,893.46, despite Oracle +9.89%. Yet the nails stay dark: the 10-year eased to 4.84% and Brent fell 1.9% to $83.17. The gate stays closed.",
+   "kr": "자사주 매입 마지막 날이 최근 4거래일 중 가장 나빴다. 외국인은 8거래일 연속 코스피를 2조8,100억 원어치 팔았고, 지수는 장중 4,899.99까지 밀린 끝에 2.36% 내린 5,010.04로 5,000선을 간신히 지켰다. 원/달러는 22.1원 뛴 1,344.4원. 월요일 헬스케어로 들어온 매수세는 하루 만에 되돌려졌다. 삼성바이오로직스 −6.25%, 셀트리온 −5.08%, 유한양행 −4.21%. 코스닥은 0.86% 오른 740.52로 버텼다. 밤사이 근원 PPI가 예상(+0.2%)의 두 배인 +0.4%로 나오고 윌리엄스 뉴욕 연은 총재가 추가 인상을 시사하자 다우는 1.62% 밀려 올해 상승분을 모두 반납했고, S&P 500은 오라클 +9.89%에도 1.30% 내린 6,893.46. 그래도 3대 악재는 꺼져 있다. 10년물은 4.84%로 내렸고 브렌트유는 1.9% 하락한 $83.17. 바이오 게이트는 닫힘 유지."
+  },
+  "regime": {
+   "en": "TRANSITION — leaning risk-off: equity and FX stress (eighth day of foreign KOSPI selling, won 1,344) without the nails; the Fed is still the one input tightening",
+   "kr": "TRANSITION — 위험회피 쪽으로 기울어짐. 3대 악재 없이 주식·환율에서 스트레스가 커졌다(외국인 8거래일 연속 코스피 매도, 원/달러 1,344원). 조이는 변수는 여전히 연준 하나"
+  },
+  "nails": 0
+ },
+ {
   "date": "2026-12-15",
   "headline": {
    "en": "Seoul clawed back part of Friday's loss, then New York handed some of it back. The KOSPI rose 1.32% to 5,131.24 even as foreigners sold another ₩963.8bn, a seventh straight session; the Kosdaq jumped 3.71% to 734.17 on foreign and institutional buying, led by biotech — ABL Bio +22.52% on early breast-cancer data, Alteogen +8.42%, Samsung Biologics +5.04% to a 20-session high. Overnight the S&P 500 fell 1.15% to 6,984.58, back below 7,000, as AI-funding worries returned and bank stocks slid on cyber-attack fears; the SOX lost 3.07%. The 10-year eased 2bp to 4.86% on Treasury par, Brent held at $84.78 and a January hike is priced at 82.7%. No nail is lit. SK hynix's buyback ends today. The gate stays closed.",

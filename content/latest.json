@@ -1,12 +1,12 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "as_of": {
-  "en": "15 Dec 2026, 08:40 KST · US close 14 Dec (S&P 500 −1.15%, Nasdaq −1.18%, Dow −1.01%) · KRX close 14 Dec (KOSPI +1.32%, Kosdaq +3.71%) · Treasury par through 14 Dec",
-  "kr": "2026년 12월 15일 08:40 KST · 미국 12/14 종가(S&P 500 −1.15%, 나스닥 −1.18%, 다우 −1.01%) · 국내 12/14 종가(코스피 +1.32%, 코스닥 +3.71%) · 재무부 par 금리 12/14분까지 반영"
+  "en": "16 Dec 2026, 08:40 KST · US close 15 Dec (S&P 500 −1.30%, Nasdaq −0.87%, Dow −1.62%) · KRX close 15 Dec (KOSPI −2.36%, Kosdaq +0.86%) · Treasury par through 15 Dec",
+  "kr": "2026년 12월 16일 08:40 KST · 미국 12/15 종가(S&P 500 −1.30%, 나스닥 −0.87%, 다우 −1.62%) · 국내 12/15 종가(코스피 −2.36%, 코스닥 +0.86%) · 재무부 par 금리 12/15분까지 반영"
  },
  "headline": {
-  "en": "Seoul clawed back part of Friday's loss, then New York handed some of it back. The KOSPI rose 1.32% to 5,131.24 even as foreigners sold another ₩963.8bn, a seventh straight session; the Kosdaq jumped 3.71% to 734.17 on foreign and institutional buying, led by biotech — ABL Bio +22.52% on early breast-cancer data, Alteogen +8.42%, Samsung Biologics +5.04% to a 20-session high. Overnight the S&P 500 fell 1.15% to 6,984.58, back below 7,000, as AI-funding worries returned and bank stocks slid on cyber-attack fears; the SOX lost 3.07%. The 10-year eased 2bp to 4.86% on Treasury par, Brent held at $84.78 and a January hike is priced at 82.7%. No nail is lit. SK hynix's buyback ends today. The gate stays closed.",
-  "kr": "서울은 금요일 낙폭 일부를 되찾았고, 밤사이 뉴욕은 그 일부를 다시 내줬다. 코스피는 외국인이 7거래일 연속 9,638억 원을 더 팔았는데도 1.32% 오른 5,131.24로 마감했다. 코스닥은 외국인·기관 동반 매수에 3.71% 뛴 734.17. 바이오가 반등을 이끌었다. 에이비엘바이오는 유방암 초기 임상 데이터에 22.52% 급등했고, 알테오젠 +8.42%, 삼성바이오로직스는 5.04% 올라 20거래일 신고가. 밤사이 S&P 500은 AI 투자 자금 우려가 되살아나고 사이버 공격 우려에 은행주가 밀리며 1.15% 내린 6,984.58로 7,000선을 내줬다. 필라델피아 반도체지수는 −3.07%. 10년물은 재무부 par 기준 2bp 내린 4.86%, 브렌트유는 $84.78로 보합, 1월 인상 확률은 82.7%. 3대 악재 점등은 0개. SK하이닉스 자사주 매입은 오늘 끝난다. 바이오 게이트는 닫힘 유지."
+  "en": "The buyback's last day was the market's worst in four sessions. Foreigners sold ₩2.81tn of KOSPI stock, an eighth straight session, and the index fell 2.36% to 5,010.04 after touching 4,899.99; the won lost 22.1 to 1,344.4. Monday's healthcare bid reversed — Samsung Biologics −6.25%, Celltrion −5.08%, Yuhan −4.21% — while the Kosdaq edged up 0.86% to 740.52. Overnight a hot core PPI (+0.4% vs +0.2%) and a hawkish John Williams sent the Dow down 1.62%, erasing its 2026 gain, and the S&P 500 down 1.30% to 6,893.46, despite Oracle +9.89%. Yet the nails stay dark: the 10-year eased to 4.84% and Brent fell 1.9% to $83.17. The gate stays closed.",
+  "kr": "자사주 매입 마지막 날이 최근 4거래일 중 가장 나빴다. 외국인은 8거래일 연속 코스피를 2조8,100억 원어치 팔았고, 지수는 장중 4,899.99까지 밀린 끝에 2.36% 내린 5,010.04로 5,000선을 간신히 지켰다. 원/달러는 22.1원 뛴 1,344.4원. 월요일 헬스케어로 들어온 매수세는 하루 만에 되돌려졌다. 삼성바이오로직스 −6.25%, 셀트리온 −5.08%, 유한양행 −4.21%. 코스닥은 0.86% 오른 740.52로 버텼다. 밤사이 근원 PPI가 예상(+0.2%)의 두 배인 +0.4%로 나오고 윌리엄스 뉴욕 연은 총재가 추가 인상을 시사하자 다우는 1.62% 밀려 올해 상승분을 모두 반납했고, S&P 500은 오라클 +9.89%에도 1.30% 내린 6,893.46. 그래도 3대 악재는 꺼져 있다. 10년물은 4.84%로 내렸고 브렌트유는 1.9% 하락한 $83.17. 바이오 게이트는 닫힘 유지."
  },
  "regime": {
   "label": {
@@ -14,12 +14,12 @@
    "kr": "레짐"
   },
   "value": {
-   "en": "TRANSITION — a relief bounce in Seoul met renewed AI-funding stress in New York; no nails lit, the Fed still the one input tightening (January hike 82.7%)",
-   "kr": "TRANSITION — 서울의 안도 반등이 뉴욕의 AI 자금 불안 재점화와 맞부딪혔다. 3대 악재 점등 0개, 조이는 변수는 여전히 연준 하나(1월 인상 확률 82.7%)"
+   "en": "TRANSITION — leaning risk-off: equity and FX stress (eighth day of foreign KOSPI selling, won 1,344) without the nails; the Fed is still the one input tightening",
+   "kr": "TRANSITION — 위험회피 쪽으로 기울어짐. 3대 악재 없이 주식·환율에서 스트레스가 커졌다(외국인 8거래일 연속 코스피 매도, 원/달러 1,344원). 조이는 변수는 여전히 연준 하나"
   },
   "note": {
-   "en": "Data file: data/latest.json is the 14 Dec 19:07 KST snapshot, about 13.5 hours old at writing — within the two-day limit; today's 07:30 KST snapshot was not yet in the repository. No failed series are logged. In the file the 10-year series ends 10 Dec, USD/KRW 11 Dec and Brent 8 Dec; ETF quotes are 11 Dec closes. On the file the nails count is 0 of 3 (build.py method, latest vs about 60 sessions earlier): US 10Y 4.93% on 10 Dec vs 4.97% on 14 Sep — below; USD/KRW 1,324.91 on 11 Dec vs 1,385.61 on 18 Sep — below; Brent (EIA daily) $101.36 on 8 Dec vs $130.80 on 15 Sep — below. The latest published figures keep the count at 0: Treasury par 10-year 4.86% on 14 Dec (−2bp; 2-year 4.72%, 30-year 5.24%; home.treasury.gov) vs 5.00% on 15 Sep; Seoul 15:30 close 1,322.3 (−5.4; Digital Daily 18:11 KST 14 Dec); Brent February settled $84.78 (+$0.01) on 14 Dec (CNBC via The Circuitry, 14 Dec). 14 Dec ETF closes fetched separately from Alpha Vantage: SPY $697.43 (−1.11%), XBI $155.89 (−0.28%), EWY $139.47 (−2.05%), TLT $82.34 (+0.68%), UUP $30.30 (+0.43%).",
-   "kr": "데이터 파일: data/latest.json은 12/14 19:07 스냅샷으로 작성 시점 기준 약 13.5시간 경과, '2일 이내' 기준 충족. 오늘 07:30 스냅샷은 작성 시점에 저장소에 반영되지 않았다. 수집 실패 기록은 없다. 파일 내 10년물은 12/10, 원/달러는 12/11, Brent는 12/8에서 끝나고 ETF 시세는 12/11 종가다. 파일 기준 3대 지표는 0/3 점등(build.py 방식, 최신값 vs 약 60거래일 전). 12/10 미 10년물 4.93%는 9/14 4.97%보다 낮고, 12/11 원/달러 1,324.91원은 9/18 1,385.61원보다 낮으며, 12/8 Brent(EIA 일간) $101.36은 9/15 $130.80을 밑돈다. 최신 공표치로도 0개다. 재무부 par 기준 12/14 10년물 4.86%(−2bp, 2년물 4.72%, 30년물 5.24%, home.treasury.gov)는 9/15 5.00%보다 낮고, 서울 외환시장 15:30 종가는 1,322.3원(−5.4원, 디지털데일리 12/14 18:11), 브렌트 2월물은 12/14 $84.78(+$0.01)에 정산됐다(CNBC 인용 The Circuitry 12/14). 12/14 ETF 종가는 알파밴티지에서 별도 조회: SPY $697.43(−1.11%), XBI $155.89(−0.28%), EWY $139.47(−2.05%), TLT $82.34(+0.68%), UUP $30.30(+0.43%)."
+   "en": "Data file: data/latest.json is the 16 Dec 01:09 KST snapshot, about 7.5 hours old at writing — within the two-day limit. No failed series are logged. In the file the 10-year series ends 11 Dec, USD/KRW 14 Dec and Brent 8 Dec; ETF quotes are 14 Dec closes. On the file the nails count is 0 of 3 (build.py method, latest vs about 60 sessions earlier): US 10Y 4.88% on 11 Dec vs 5.00% on 15 Sep — below; USD/KRW 1,324.22 on 14 Dec vs 1,374.54 on 21 Sep — below; Brent (EIA daily) $101.36 on 8 Dec vs $130.80 on 15 Sep — below. The latest published figures keep the count at 0, though the won is moving the wrong way: Treasury par 10-year 4.84% on 15 Dec (−2bp; 2-year 4.67%, 30-year 5.24%; home.treasury.gov) vs 5.00% on 15 Sep; Seoul 15:30 close 1,344.4 (+22.1, the weakest since 23 Nov; News1, 15 Dec) — still below 1,374.54; Brent February settled $83.17 (−$1.61, −1.90%) on 15 Dec, a four-month low (SBS, 16 Dec). 15 Dec ETF closes fetched separately from Alpha Vantage: SPY $688.57 (−1.27%), XBI $155.01 (−0.56%); the EWY quote returned a prior close that does not match the 14 Dec close, so its 15 Dec figure is not confirmed.",
+   "kr": "데이터 파일: data/latest.json은 12/16 01:09 스냅샷으로 작성 시점 기준 약 7.5시간 경과, '2일 이내' 기준 충족. 수집 실패 기록은 없다. 파일 내 10년물은 12/11, 원/달러는 12/14, Brent는 12/8에서 끝나고 ETF 시세는 12/14 종가다. 파일 기준 3대 지표는 0/3 점등(build.py 방식, 최신값 vs 약 60거래일 전). 12/11 미 10년물 4.88%는 9/15 5.00%보다 낮고, 12/14 원/달러 1,324.22원은 9/21 1,374.54원보다 낮으며, 12/8 Brent(EIA 일간) $101.36은 9/15 $130.80을 밑돈다. 최신 공표치로도 0개지만 원화는 반대 방향으로 움직이고 있다. 재무부 par 기준 12/15 10년물 4.84%(−2bp, 2년물 4.67%, 30년물 5.24%, home.treasury.gov)는 9/15 5.00%보다 낮다. 서울 외환시장 15:30 종가는 22.1원 오른 1,344.4원으로 11/23 이후 최고(뉴스1 12/15)지만 1,374.54원에는 못 미친다. 브렌트 2월물은 12/15 $1.61(1.90%) 내린 $83.17로 4개월 저점에 정산(SBS 12/16). 12/15 ETF 종가는 알파밴티지에서 별도 조회: SPY $688.57(−1.27%), XBI $155.01(−0.56%). EWY는 응답의 전일 종가가 12/14 종가와 맞지 않아 12/15 수치를 확정하지 못했다."
   }
  },
  "posture": [
@@ -29,12 +29,12 @@
     "kr": "미국 / 나스닥"
    },
    "stance": {
-    "en": "Defensive — the chip bounce did not last a session; AI-funding doubts and a priced January hike sit ahead of PPI tonight and Micron on Thursday",
-    "kr": "방어적 — 반도체 반등은 하루를 못 갔다. AI 자금 조달 의구심과 이미 반영된 1월 인상을 안고 오늘 밤 PPI, 목요일 마이크론 실적을 맞는다"
+    "en": "Defensive — core PPI ran hot, Williams wants higher rates next year and the Dow has given back its year; Micron early Friday KST is the next test",
+    "kr": "방어적 — 근원 PPI가 뜨거웠고 윌리엄스 총재는 내년 추가 인상을 언급했으며 다우는 올해 상승분을 모두 반납했다. 다음 시험대는 한국 시간 12/18 새벽 마이크론 실적"
    },
    "note": {
-    "en": "On 14 Dec the Dow fell 494.33pt (−1.01%) to 48,499.55, the S&P 500 81.59pt (−1.15%) to 6,984.58 and the Nasdaq Composite 279.21pt (−1.18%) to 23,308.75 (Etoday 06:10 KST 15 Dec). The Nasdaq had been up as much as 1.4% before reversing in the afternoon: worries over how AI data-centre construction will be financed hit large-cap tech, the Philadelphia Semiconductor Index fell 3.07%, and banks slid on fears of cyber-attacks on the financial system, JPMorgan about −3% (News1 06:30 KST 15 Dec). After the bell Oracle reported cloud revenue up about 80% y/y and rose 4.53% in extended trading (News1). Treasury par: 2-year 4.72% (−2bp), 10-year 4.86% (−2bp), 30-year 5.24% (−2bp). Brent February settled $84.78 (+$0.01) and WTI January $77.52 (+0.4%) near four-month lows, with Hormuz tanker attacks offset by surplus expectations (CNBC via The Circuitry). The dollar index traded near 105.9, its strongest since March 2025, and CME FedWatch priced an 82.7% chance of a 25bp January hike at 08:37 UTC, up from 80.4% on Friday (MarketSpeaker, 14 Dec); the Fed hiked to 4.00–4.25% on 9 Dec and its dots show two more hikes in 2027. XBI closed $155.89 (−0.28%, Alpha Vantage).",
-    "kr": "12/14 다우는 494.33p(1.01%) 내린 48,499.55, S&P 500은 81.59p(1.15%) 내린 6,984.58, 나스닥 종합은 279.21p(1.18%) 내린 23,308.75에 마감했다(이투데이 12/15 06:10). 나스닥은 장중 1.4%까지 올랐다가 오후 들어 하락 반전했다. AI 데이터센터 건설 자금 조달 우려가 대형 기술주를 눌러 필라델피아 반도체지수가 3.07% 빠졌고, 금융 시스템을 겨냥한 사이버 공격 우려로 은행주도 흔들려 JP모건이 3% 가까이 밀렸다(뉴스1 12/15 06:30). 장 마감 후 오라클은 클라우드 매출이 전년 대비 약 80% 늘었다고 발표해 시간외 4.53% 상승(뉴스1). 재무부 par 기준 2년물 4.72%(−2bp), 10년물 4.86%(−2bp), 30년물 5.24%(−2bp). 호르무즈 유조선 피격과 공급 과잉 전망이 맞서며 브렌트 2월물은 $84.78(+$0.01), WTI 1월물은 $77.52(+0.4%)로 4개월 저점권에서 정산(CNBC 인용 The Circuitry). 달러인덱스는 2025년 3월 이후 최고인 105.9 부근, CME 페드워치의 1월 25bp 인상 확률은 12/14 08:37(UTC) 82.7%로 금요일 80.4%에서 높아졌다(MarketSpeaker 12/14). 연준은 12/9 기준금리를 4.00~4.25%로 올렸고 점도표는 2027년 두 차례 추가 인상을 시사했다. XBI는 0.28% 내린 $155.89(알파밴티지)."
+    "en": "On 15 Dec the Dow fell 786.04pt (−1.62%) to 47,713.51, wiping out its 2026 gain, the S&P 500 91.12pt (−1.30%) to 6,893.46 and the Nasdaq Composite 202.32pt (−0.87%) to 23,106.43 (Newspim 06:25 KST 16 Dec). November PPI fell 0.1% m/m, as expected, and slowed to 5.7% y/y from 6.3%, with gasoline −15.6% (Newsis 23:20 KST 15 Dec); but core PPI rose 0.4% against a 0.2% forecast, and New York Fed President John Williams said rates would need to rise further next year. Oracle jumped 9.89% on fiscal 2Q27 revenue of $22.1bn (+38% y/y), but Nvidia fell 3.56% to a 2026 low, the SOX slipped 0.52%, Micron rose 0.49%, and Pfizer lost 4.86% on lower 2027 guidance. A January hike stays priced at 82.7% (CME FedWatch, per Newspim). Treasury par: 2-year 4.67% (−5bp), 10-year 4.84% (−2bp), 30-year 5.24% (unchanged). Brent February settled $83.17 (−1.90%) and WTI $76.08 (−1.9%). SPY closed $688.57 (−1.27%) and XBI $155.01 (−0.56%, Alpha Vantage).",
+    "kr": "12/15 다우는 786.04p(1.62%) 내린 47,713.51로 올해 상승분을 모두 반납했고, S&P 500은 91.12p(1.30%) 내린 6,893.46, 나스닥 종합은 202.32p(0.87%) 내린 23,106.43에 마감했다(뉴스핌 12/16 06:25). 11월 PPI는 전월 대비 0.1% 하락해 예상에 부합했고 전년 대비 상승률도 6.3%에서 5.7%로 낮아졌다. 휘발유가 15.6% 급락한 영향이다(뉴시스 12/15 23:20). 문제는 근원 PPI로, 예상치 0.2%의 두 배인 0.4% 올랐다. 존 윌리엄스 뉴욕 연은 총재는 물가를 되돌리려면 내년에 금리를 더 올려야 한다고 밝혔다. 오라클은 2027 회계연도 2분기 매출 221억 달러(+38%)에 9.89% 급등했지만, 엔비디아는 3.56% 내려 연중 최저치를 새로 썼다. 필라델피아 반도체지수 −0.52%, 마이크론 +0.49%, 화이자는 내년 가이던스 하향에 −4.86%. 1월 인상 확률은 82.7%(CME 페드워치, 뉴스핌 인용). 재무부 par 기준 2년물 4.67%(−5bp), 10년물 4.84%(−2bp), 30년물 5.24%(보합). 브렌트 2월물 $83.17(−1.90%), WTI $76.08(−1.9%). SPY $688.57(−1.27%), XBI $155.01(−0.56%, 알파밴티지)."
    }
   },
   {
@@ -43,12 +43,12 @@
     "kr": "홍콩 / HKEX"
    },
    "stance": {
-    "en": "Out — no change; a small rebound on policy support and autos, with no funding tailwind for 18A biotech",
-    "kr": "관망 — 변화 없음. 정책 기대와 자동차주에 소폭 반등했지만 18A 바이오에 자금 순풍은 없다"
+    "en": "Out — no change; Monday's small rebound gave way to tech-led selling under a strong dollar",
+    "kr": "관망 — 변화 없음. 월요일의 소폭 반등은 강달러 속 기술주 매도에 다시 밀렸다"
    },
    "note": {
-    "en": "On 14 Dec the Hang Seng rose 104.96pt (+0.47%) to 22,332.37 on HK$172.2bn turnover, as Beijing reiterated its commitment to stable markets and investors watched G20 talks in Miami; autos led (Great Wall Motor +14.56%, Geely +7.11%, BYD +5.79%), Tencent +1.15% and Alibaba +0.95%, while banks and PetroChina (−1.53%) lagged (ad-hoc-news, 14 Dec). Healthcare was not among the reported drivers. The HKMA base rate stands at 4.50% after following the Fed, and a further January hike is priced in the US — the peg keeps importing the tightening.",
-    "kr": "12/14 항셍지수는 104.96p(0.47%) 오른 22,332.37로 마감, 거래대금은 1,722억 홍콩달러. 중국 당국이 시장 안정 의지를 재확인했고 마이애미 G20 회담에 시선이 쏠렸다. 자동차주가 상승을 주도했고(장성기차 +14.56%, 지리차 +7.11%, BYD +5.79%) 텐센트 +1.15%, 알리바바 +0.95%. 은행주와 페트로차이나(−1.53%)는 약세(ad-hoc-news 12/14). 헬스케어는 상승 주도 업종으로 언급되지 않았다. 연준을 따라 올린 HKMA 기준금리는 4.50%이고 미국의 1월 추가 인상이 가격에 반영돼 있어, 페그제를 통한 긴축 수입은 계속된다."
+    "en": "On 15 Dec the Hang Seng fell 206.01pt (−0.92%) to 22,126.36 on HK$165.8bn turnover, recovering from an intraday low near 22,000; tech led the decline on renewed AI-trade worries and a high US dollar index, while state-owned names held up (Longbridge/Zhitong; ad-hoc-news, 15 Dec). Healthcare was not among the reported drivers. The HKMA base rate stands at 4.50% after following the Fed, and with a further January hike priced in the US and Williams calling for higher rates in 2027, the peg keeps importing the tightening. Nothing here argues for 18A biotech exposure.",
+    "kr": "12/15 항셍지수는 206.01p(0.92%) 내린 22,126.36으로 마감, 거래대금은 1,658억 홍콩달러. 장중 22,000선 부근까지 밀렸다가 일부 만회했다. AI 트레이드 우려 재점화와 달러인덱스 강세 속에 기술주가 하락을 주도했고 국유기업주는 상대적으로 버텼다(롱브릿지·즈퉁재경, ad-hoc-news 12/15). 헬스케어는 주요 변수로 언급되지 않았다. 연준을 따라 올린 HKMA 기준금리는 4.50%. 미국의 1월 추가 인상이 가격에 반영돼 있고 윌리엄스 총재까지 내년 인상을 거론한 만큼 페그제를 통한 긴축 수입은 계속된다. 18A 바이오 비중을 늘릴 근거는 여기서 보이지 않는다."
    }
   },
   {
@@ -57,12 +57,12 @@
     "kr": "한국 / 코스닥"
    },
    "stance": {
-    "en": "Cash — Monday's rebound was led by Kosdaq and biotech, but foreigners still sold the KOSPI; the buyback ends today and New York fell 1.15% overnight",
-    "kr": "현금 — 월요일 반등은 코스닥·바이오가 주도했지만 외국인은 코스피를 계속 팔았다. 자사주 매입은 오늘 끝나고 밤사이 뉴욕은 1.15% 밀렸다"
+    "en": "Cash — the buyback ended with the KOSPI's worst day in four, foreign selling at ₩2.8tn and the won 22 weaker; the Kosdaq held up, but not on biotech",
+    "kr": "현금 — 자사주 매입은 외국인 2조8,000억 원 매도, 원화 22원 급락과 함께 끝났다. 코스닥은 버텼지만 바이오 덕은 아니었다"
    },
    "note": {
-    "en": "The KOSPI opened at 5,163.16, reached 5,192.72 and gave back part of it to close +66.92pt (+1.32%) at 5,131.24; the Kosdaq opened at 722.30, ranged 720.87–736.87 and closed +26.29pt (+3.71%) at 734.17, with 1,278 issues up and 394 down (Digital Daily 18:11 KST; Seoul Shinmun 16:51 KST, 14 Dec). Daum's KRX flows — KOSPI: foreigners −₩963.8bn, institutions +₩413.7bn, individuals −₩387.1bn; Kosdaq: foreigners +₩144.0bn, institutions +₩88.2bn, individuals −₩211.3bn (Digital Daily: KOSPI −₩965.2bn / +₩418.6bn / −₩391.6bn; Kosdaq +₩143.5bn / +₩84.7bn / −₩222.2bn). Foreigners have now sold the KOSPI seven sessions running, since 4 Dec — about ₩7.8tn on Daum's figures — while turning buyers on the Kosdaq. Samsung Electronics slipped 0.23% to ₩175,500 and SK hynix rose 2.23% to ₩1,191,000. The won closed at 1,322.3 at 15:30 (−5.4). Into Tuesday: the S&P 500's 1.15% fall, a 3.07% drop in the SOX and EWY −2.05% point to a soft open. SK hynix's ₩20tn buyback — about 750,000 shares a day, roughly ₩800bn — ends today after reaching 94.17% of the 14.92m-share target by 11 Dec (Market Ink 23:00 KST 14 Dec). Micron reports at 06:30 KST on 18 Dec and the Bank of Japan decides on 18 Dec.",
-    "kr": "코스피는 5,163.16에 출발해 5,192.72까지 오른 뒤 상승폭을 일부 반납, 66.92p(1.32%) 오른 5,131.24로 마감했다. 코스닥은 722.30에 출발해 720.87~736.87 사이에서 움직인 끝에 26.29p(3.71%) 오른 734.17. 상승 1,278·하락 394 종목(디지털데일리 12/14 18:11, 서울신문 16:51). 다음 금융 KRX 수급은 코스피 외국인 −9,638억·기관 +4,137억·개인 −3,871억 원, 코스닥 외국인 +1,440억·기관 +882억·개인 −2,113억 원(디지털데일리: 코스피 −9,652억/+4,186억/−3,916억 원, 코스닥 +1,435억/+847억/−2,222억 원). 외국인은 12/4부터 7거래일 연속 코스피를 순매도해 다음 금융 기준 누적 약 7조8,000억 원에 달했지만, 코스닥에서는 매수로 돌아섰다. 삼성전자는 0.23% 내린 ₩175,500, SK하이닉스는 2.23% 오른 ₩1,191,000. 원/달러는 15:30 기준 5.4원 내린 1,322.3원. 화요일을 앞두고 S&P 500 −1.15%, 필라델피아 반도체 −3.07%, EWY −2.05%는 약세 출발을 가리킨다. 하루 약 75만 주(약 8,000억 원)씩 사들이던 SK하이닉스의 20조 원 자사주 매입은 12/11까지 목표 1,492만 주의 94.17%를 채우고 오늘 종료된다(마켓잉크 12/14 23:00). 마이크론 실적은 한국 시간 12/18 06:30, 일본은행 금리 결정은 12/18."
+    "en": "The KOSPI fell below 5,000 around 10:15, reached 4,899.99 in the afternoon — its first intraday break of 5,000 since 27 Nov — and closed −121.20pt (−2.36%) at 5,010.04, with 651 issues down and 224 up (Hankyung 15:55 KST, 15 Dec). The Kosdaq turned positive and closed +6.35pt (+0.86%) at 740.52, led by robotics and stablecoin themes (Rainbow Robotics +7.98%; LC News 15:57 KST). Daum's KRX flows — KOSPI: foreigners −₩2,808.2bn, institutions +₩297.4bn, individuals +₩1,697.4bn; Kosdaq: foreigners −₩134.0bn, institutions +₩111.8bn, individuals +₩38.3bn (Hankyung: KOSPI −₩2,802.7bn / +₩300.6bn / +₩1,691.2bn). Foreigners have now sold the KOSPI eight sessions running since 4 Dec, about ₩10.6tn on Daum's figures; on 15 Dec ₩788.1bn of it was Samsung Electronics (−2.17% to ₩171,700) and ₩850.4bn SK hynix (−3.02% to ₩1,155,000), 58% of the day's total (Financial News 16:33 KST). The won closed at 1,344.4 at 15:30 (+22.1; News1). SK hynix's ₩20tn buyback finished at about 99% of target; per press the company plans a further ~₩10tn of buybacks and cancellation before the 2026 year-end dividend (Financial News, 15 Dec) — not yet a filed programme. Into Wednesday: S&P 500 −1.30% but SOX only −0.52% and Micron +0.49%.",
+    "kr": "코스피는 오전 10시 15분께 5,000선을 내준 뒤 오후 4,899.99까지 밀려 11/27 이후 처음 장중 5,000선이 무너졌고, 121.20p(2.36%) 내린 5,010.04로 마감했다. 하락 651·상승 224 종목(한국경제 12/15 15:55). 코스닥은 상승 전환해 6.35p(0.86%) 오른 740.52로 마감, 로봇·스테이블코인 테마가 지수를 끌어올렸다(레인보우로보틱스 +7.98%, 라이센스뉴스 15:57). 다음 금융 KRX 수급은 코스피 외국인 −2조8,082억·기관 +2,974억·개인 +1조6,974억 원, 코스닥 외국인 −1,340억·기관 +1,118억·개인 +383억 원(한국경제: 코스피 −2조8,027억/+3,006억/+1조6,912억 원). 외국인은 12/4부터 8거래일 연속 코스피를 순매도해 다음 금융 기준 누적 약 10조6,000억 원. 15일에는 삼성전자(−2.17%, ₩171,700) 7,881억 원, SK하이닉스(−3.02%, ₩1,155,000) 8,504억 원으로 두 종목이 당일 외국인 매도의 58%를 차지했다(파이낸셜뉴스 16:33). 원/달러는 15:30 기준 22.1원 오른 1,344.4원(뉴스1). SK하이닉스 20조 원 자사주 매입은 목표의 약 99%를 채우고 끝났다. 보도에 따르면 회사는 2026년 결산배당 전까지 약 10조 원 규모의 추가 매입·소각을 추진할 계획이나(파이낸셜뉴스 12/15) 아직 공시된 프로그램은 아니다. 수요일 장을 앞두고 S&P 500은 −1.30%였지만 필라델피아 반도체는 −0.52%, 마이크론은 +0.49%에 그쳤다."
    }
   }
  ],
@@ -76,8 +76,8 @@
    "kr": "닫힘"
   },
   "note": {
-   "en": "Closed. Seoul biotech led Monday's rebound — 48 of 212 tracked pharma, biotech and device names rose 5% or more and only two fell that much (Medipana, 14 Dec): ABL Bio +22.52% on 2.67× volume after early ABL103 data, Alteogen +8.42%, PharmaResearch +6.88%, Yuhan +5.77%, Sam Chun Dang +5.72%, Samsung Biologics +5.04% to a 20-session high and Celltrion +4.14%. But the rates and US-biotech signals did not open: XBI fell 0.28% to $155.89, the 10-year is still 4.86%, and a January hike is priced at 82.7%. One session of rebound buying after a 5% market fall, with Shinhan's strategist describing it as rebound buying in biotech and large caps (Newspim 14:04 KST), is not yet a sector bid; the gate needs XBI and US rates to confirm.",
-   "kr": "닫힘. 월요일 서울 반등은 바이오가 이끌었다. 메디파나 집계 제약·바이오·기기 212곳 가운데 48곳이 5% 넘게 올랐고 5% 이상 내린 곳은 2곳뿐이다(메디파나 12/14). 에이비엘바이오는 ABL103 초기 데이터에 거래량 평균의 2.67배를 동반하며 22.52% 급등했고, 알테오젠 +8.42%, 파마리서치 +6.88%, 유한양행 +5.77%, 삼천당제약 +5.72%, 삼성바이오로직스 +5.04%(20거래일 신고가), 셀트리온 +4.14%. 그러나 금리와 미국 바이오 신호는 열리지 않았다. XBI는 0.28% 내린 $155.89, 10년물은 여전히 4.86%, 1월 인상 확률은 82.7%. 신한투자증권도 바이오·대형주로의 반발 매수로 진단했다(뉴스핌 12/14 14:04). 5% 급락 뒤 하루의 반발 매수는 아직 업종 매수세가 아니다. 게이트가 열리려면 XBI와 미국 금리의 확인이 필요하다."
+   "en": "Closed, and Tuesday showed why. The commercial large caps that led Monday's rebound gave it back on the KOSPI's down day: Samsung Biologics −6.25% on 1.34× volume with foreigners selling 21,839 shares, Celltrion −5.08% on 1.52× (foreigners −145,234, ending their buying run), Yuhan −4.21% on 1.51×; press cited profit-taking and valuation with no company news (JKN, 15 Dec). ABL Bio held most of its data move (−1.14%) on 2.3× volume while foreigners sold 368,737 shares; Sam Chun Dang (+5.04%) was the one name that extended. In the US, XBI slipped 0.56% to $155.01 and Pfizer fell 4.86% on guidance; the 10-year is 4.84% and a January hike is still priced at 82.7%. A one-day bid that reverses on the next foreign-selling day is rotation, not a sector opening.",
+   "kr": "닫힘. 화요일 장이 그 이유를 보여줬다. 월요일 반등을 이끈 상업화 대형주가 코스피 급락일에 상승분을 그대로 내줬다. 삼성바이오로직스는 거래량 평균의 1.34배 속에 외국인이 21,839주를 팔며 −6.25%, 셀트리온은 1.52배 거래 속에 외국인 145,234주 매도로 연속 매수가 끊기며 −5.08%, 유한양행은 1.51배 거래에 −4.21%. 별도 악재 공시 없이 차익실현과 밸류에이션 부담이 거론됐다(재경일보 12/15). 에이비엘바이오는 거래량 2.3배, 외국인 368,737주 매도에도 −1.14%로 데이터 상승분 대부분을 지켰고, 상승을 이어간 곳은 삼천당제약(+5.04%) 정도였다. 미국에서는 XBI가 0.56% 내린 $155.01, 화이자는 가이던스 하향에 −4.86%. 10년물 4.84%, 1월 인상 확률 82.7%도 그대로다. 외국인 매도일에 바로 되돌려지는 하루짜리 매수세는 순환매이지 업종 개방이 아니다."
   }
  },
  "read": {
@@ -85,71 +85,17 @@
    "en": "IEUM's read",
    "kr": "IEUM's read"
   },
-  "en": "Monday told us where the selling was concentrated and where it was not. Foreigners sold the KOSPI for a seventh day — the AI-memory trade they have been exiting since 4 Dec — while buying the Kosdaq, and the money that came back went first to healthcare: commercial names to new 20-session highs, Alteogen recovering most of its post-ruling fall, and ABL Bio repricing on a small but clean ABL103 dataset (six partial responses in eight breast-cancer patients, four after ADC failure). That rotation fits the macro picture better than the index does: the nails are all dark and oil and the won have eased, so the binding constraint is not liquidity in aggregate but the Fed's January hike and the financing of AI capex — which reasserted itself in New York within hours, taking the S&P 500 back under 7,000. Today the SK hynix buyback that absorbed about ₩800bn a day of selling stops; Thursday's Micron print and Friday's BoJ decision then test the memory trade without that cushion. Biotech's relative strength is real, but it was one session on rebound buying with XBI still soft. Stance: cash.",
-  "kr": "월요일 장은 매도가 어디에 몰려 있고 어디에는 없는지 보여줬다. 외국인은 12/4부터 빠져나오던 AI 메모리 트레이드, 즉 코스피를 7일째 팔면서도 코스닥은 샀다. 돌아온 돈이 먼저 향한 곳은 헬스케어였다. 상업화 대형주는 20거래일 신고가를 다시 썼고, 알테오젠은 판결 이후 낙폭을 대부분 되돌렸으며, 에이비엘바이오는 소규모지만 깔끔한 ABL103 데이터(유방암 8명 중 6명 부분관해, 이 중 4명은 ADC 치료 실패 환자)로 재평가를 받았다. 이 순환매는 지수보다 매크로 그림에 더 잘 들어맞는다. 3대 악재는 모두 꺼져 있고 유가와 원화도 풀렸다. 결국 묶여 있는 제약은 총량의 유동성이 아니라 연준의 1월 인상과 AI 설비투자의 자금줄이고, 이 문제는 몇 시간 만에 뉴욕에서 다시 불거져 S&P 500을 7,000선 아래로 끌어내렸다. 하루 8,000억 원 안팎의 매물을 받아내던 SK하이닉스 자사주 매입은 오늘 멈춘다. 이어 목요일 마이크론 실적과 금요일 일본은행 결정이 완충 장치 없는 메모리 트레이드를 시험한다. 바이오의 상대 강도는 실재하지만, XBI가 여전히 약한 가운데 반발 매수가 들어온 하루일 뿐이다. 판단은 '현금' 유지."
+  "en": "The test we flagged for Tuesday came back clearly: with the SK hynix buyback on its last day, foreigners sold ₩2.8tn, more than half of it in the two memory names, and the won gave up 22 to 1,344. That is a flow problem, not a liquidity one — the nails are still dark, the 10-year and oil are falling — and it is the same problem New York now has: the inflation that matters to the Fed (core PPI +0.4%) and a New York Fed president talking about 2027 hikes, while AI winners split (Oracle +9.9%, Nvidia at a year low). Monday's healthcare bid did not survive the first heavy selling day; the commercial large caps gave back 4–6% and only the event-driven names (ABL Bio's data, Sam Chun Dang's SCD411 path) held. Until foreign selling stops and the won turns, Korean strength is rotation inside a shrinking pool. Micron early on 18 Dec and the BoJ the same day decide whether the memory trade finds a bid without the buyback. Stance: cash.",
+  "kr": "화요일 시험대의 답은 분명했다. SK하이닉스 자사주 매입 마지막 날 외국인은 2조8,000억 원을 팔았고 그 절반 이상이 메모리 두 종목에 몰렸으며, 원화는 22원 밀려 1,344원이 됐다. 이는 유동성이 아니라 수급의 문제다. 3대 악재는 여전히 꺼져 있고 10년물과 유가는 내려가고 있다. 같은 문제를 이제 뉴욕도 안고 있다. 연준이 보는 물가(근원 PPI +0.4%)는 뜨겁고 뉴욕 연은 총재는 2027년 인상을 거론하며, AI 승자들은 갈라지고 있다(오라클 +9.9%, 엔비디아 연중 최저). 월요일 헬스케어로 들어온 매수세는 첫 대규모 매도일을 넘기지 못했다. 상업화 대형주는 4~6% 반납했고, 버틴 것은 이벤트가 있는 종목(에이비엘바이오의 데이터, 삼천당제약의 SCD411)뿐이다. 외국인 매도가 멈추고 원화가 방향을 틀기 전까지 한국 시장의 강세는 줄어드는 자금 안에서의 순환매다. 12/18 새벽 마이크론 실적과 같은 날 일본은행 결정이 자사주 매수세 없는 메모리 트레이드에 받쳐줄 손이 있는지 가른다. 판단은 '현금' 유지."
  },
  "watchlist": [
-  {
-   "name": "ABL Bio (298380)",
-   "name_kr": "에이비엘바이오 (298380)",
-   "priority": "HIGH",
-   "trigger": {
-    "en": "+22.52% day; volume 2.67× 20-session average; +9.5% over 3 sessions; ABL103 data at SABCS",
-    "kr": "일간 +22.52%, 거래량 20거래일 평균의 2.67배, 3거래일 +9.5%, SABCS ABL103 데이터"
-   },
-   "archetype": {
-    "en": "Platform / licensing",
-    "kr": "플랫폼 / 라이선싱"
-   },
-   "driver": {
-    "en": "Bispecific and BBB-shuttle (Grabody) deals; partner and own clinical data — ABL103 (B7-H4×4-1BB) + pembrolizumab + taxane: ORR 75% (6/8) in advanced breast cancer, SABCS 2026 poster (9 Dec, US time); ABL503 (PD-L1×4-1BB) FDA fast track for acral melanoma (7 Dec)",
-    "kr": "이중항체·BBB 셔틀(그랩바디) 기술이전, 파트너 및 자체 임상 데이터 — ABL103(B7-H4×4-1BB)+펨브롤리주맙+탁산 진행성 유방암 ORR 75%(8명 중 6명), SABCS 2026 포스터(미 현지 12/9), ABL503(PD-L1×4-1BB) 말단 흑색종 FDA 패스트트랙(12/7)"
-   },
-   "last": "₩52,500 (+22.52%)",
-   "tag": {
-    "en": "KRX close 14 Dec (Daum Finance); prior close ₩42,850. Foreign ownership 12.07% on 14 Dec (12.11% on 11 Dec; Daum Finance investor data)",
-    "kr": "KRX 종가 12/14(다음 금융), 전일 종가 ₩42,850. 외국인 지분율 12/14 12.07%(12/11 12.11%, 다음 금융 투자자별 매매)"
-   },
-   "level": "₩41,650 (11 Dec low) / ₩43,000 (14 Dec open and low) / ₩46,550 (10 Dec close) / ₩50,000 (8 Dec close) / ₩52,500 (14 Dec close, 20-session closing high) / ₩53,000 (1 Dec high) / ₩54,800 (14 Dec high, 20-session high) — Daum KRX series",
-   "status": {
-    "en": "A one-day repricing on data: opened at the ₩43,000 low, ran to ₩54,800 and closed +22.52% at ₩52,500 — a 20-session closing high — on 1,503,399 shares (2.67× average, about ₩76.4bn traded). The catalyst was an SABCS 2026 poster (9 Dec, US time; cutoff 26 Oct): ABL103 (B7-H4×4-1BB) with pembrolizumab and a taxane produced partial responses in 6 of 8 evaluable advanced breast-cancer patients (ORR 75%), tumour shrinkage in 7 of 8, and responses in 4 of 5 ER+/HER2− and 2 of 3 triple-negative patients; four responders had progressed after ADCs (Biotimes 18:58 KST; Newspim 14:04 KST, 14 Dec). Early, small-sample Phase 1b/2 data — the press itself flags that it does not establish efficacy. Foreigners bought 99,281 shares and institutions 111,303; Daum's ownership reading slipped 0.04pp to 12.07%. ₩50,000 is the first support; ₩54,800 the high to clear.",
-    "kr": "데이터 하나로 하루 만에 재평가됐다. 저점 ₩43,000에 출발해 ₩54,800까지 치솟은 뒤 22.52% 오른 ₩52,500에 마감, 20거래일 최고 종가다. 거래량 1,503,399주(평균의 2.67배, 거래대금 약 764억 원). 재료는 SABCS 2026 포스터 발표(미 현지 12/9, 데이터 컷오프 10/26). ABL103(B7-H4×4-1BB)을 펨브롤리주맙·탁산과 병용한 결과 평가 가능한 진행성 유방암 환자 8명 중 6명에서 부분관해(ORR 75%), 8명 중 7명에서 종양 축소가 나왔다. ER+/HER2− 5명 중 4명, 삼중음성 3명 중 2명이 반응했고, 반응 환자 6명 중 4명은 ADC 치료 후 진행된 환자였다(바이오타임즈 12/14 18:58, 뉴스핌 14:04). 소수 환자 대상 1b/2상 초기 데이터로, 보도 역시 유효성을 확정하는 결과는 아니라고 짚었다. 외국인 99,281주, 기관 111,303주 동반 순매수. 다음 금융 지분율은 0.04%p 내린 12.07%. 첫 지지선은 ₩50,000, 넘어야 할 고점은 ₩54,800."
-   }
-  },
-  {
-   "name": "PharmaResearch (214450)",
-   "name_kr": "파마리서치 (214450)",
-   "priority": "HIGH",
-   "trigger": {
-    "en": "+6.88% day; foreign net buying 6+ sessions running; foreign ownership +0.31pp over 3 sessions (Daum)",
-    "kr": "일간 +6.88%, 외국인 6거래일 이상 연속 순매수, 외국인 지분율 3거래일 +0.31%p(다음 금융)"
-   },
-   "archetype": {
-    "en": "Commercial-stage compounder",
-    "kr": "상업화 단계 컴파운더"
-   },
-   "driver": {
-    "en": "Earnings revisions — 3Q26 preliminary: revenue ₩171.5bn (+26.7% y/y), operating profit ₩62.6bn (+1.2%); Sangsangin forecasts 4Q revenue ₩179.8bn (+25.4%) and operating profit ₩60.2bn (+16%), with domestic Rejuran growth slowing on competition; aesthetics and cosmetics exports",
-    "kr": "실적 추정치 — 3Q26 잠정 매출 1,715억 원(+26.7% YoY), 영업이익 626억 원(+1.2%). 상상인증권은 4Q 매출 1,798억 원(+25.4%), 영업이익 602억 원(+16%)을 전망하며 경쟁 심화로 국내 리쥬란 성장 둔화를 지적, 에스테틱·화장품 수출"
-   },
-   "last": "₩256,500 (+6.88%)",
-   "tag": {
-    "en": "KRX close 14 Dec (Daum Finance); prior close ₩240,000. Foreign ownership 17.93% on 14 Dec (17.85% on 11 Dec; Daum Finance investor data)",
-    "kr": "KRX 종가 12/14(다음 금융), 전일 종가 ₩240,000. 외국인 지분율 12/14 17.93%(12/11 17.85%, 다음 금융 투자자별 매매)"
-   },
-   "level": "₩238,000 (11 Dec low, 20-session low) / ₩242,000 (14 Dec open and low) / ₩245,000 (8 Dec low, retaken) / ₩252,000 (10 Dec close) / ₩258,000 (14 Dec high) / ₩262,000 (former floor, resistance) / ₩278,500 (27 Nov close, 20-session closing high) — Daum KRX series",
-   "status": {
-    "en": "Took back Friday's break in one session: opened at the ₩242,000 low, reached ₩258,000 and closed +6.88% at ₩256,500 on 59,266 shares (0.71× average). Foreigners bought 11,866 shares — still buying, a run the script counts at six sessions or more — and institutions 2,059; ownership 17.93% (+0.08pp). No company disclosure was found; the move matched the sector rebound. The rally came on below-average volume, so ₩245,000 remains the line that matters; ₩262,000, the old floor, is the resistance above.",
-    "kr": "금요일 이탈분을 하루 만에 되돌렸다. 저점 ₩242,000에 출발해 ₩258,000까지 올랐고 6.88% 오른 ₩256,500에 마감, 거래량 59,266주(평균의 0.71배). 외국인은 11,866주를 사 매수를 이어갔고(스크립트 집계 6거래일 이상 연속) 기관도 2,059주 순매수. 지분율 17.93%(+0.08%p). 확인된 회사 공시는 없고 업종 반등과 함께 움직였다. 거래량이 평균에 못 미친 반등이라 의미 있는 기준선은 여전히 ₩245,000, 위로는 옛 바닥 ₩262,000이 저항이다."
-   }
-  },
   {
    "name": "Sam Chun Dang Pharm (000250)",
    "name_kr": "삼천당제약 (000250)",
    "priority": "HIGH",
    "trigger": {
-    "en": "+5.72% day; foreign ownership +0.45pp over 3 sessions; foreigners net bought 3 sessions running",
-    "kr": "일간 +5.72%, 외국인 지분율 3거래일 +0.45%p, 외국인 3거래일 연속 순매수"
+    "en": "+5.04% day; foreign ownership +0.52pp over 3 sessions; foreigners net bought 4 sessions running; +5.3% over 3 sessions",
+    "kr": "일간 +5.04%, 외국인 지분율 3거래일 +0.52%p, 외국인 4거래일 연속 순매수, 3거래일 +5.3%"
    },
    "archetype": {
     "en": "Formulation platform",
@@ -159,15 +105,42 @@
     "en": "SCD411 (aflibercept) — US: FDA complete response letter (18 Aug, made public 18 Nov), resubmission 6 Nov; Japan: NHI listing 12 Nov, partner Daiichi Sankyo Espha plans a February 2027 launch (Medicopharma, 3 Dec); oral/SC formulation deals",
     "kr": "SCD411(아플리버셉트) — 미국: FDA 보완요구서(8/18자, 11/18 공개), 11/6 보완자료 제출. 일본: 11/12 약가 등재, 파트너 다이이찌산쿄에스파 2027년 2월 출시 계획(메디코파마 12/3), 경구·SC 제형 기술이전"
    },
-   "last": "₩190,400 (+5.72%)",
+   "last": "₩200,000 (+5.04%)",
    "tag": {
-    "en": "KRX close 14 Dec (Daum Finance); prior close ₩180,100. Foreign ownership 2.73% on 14 Dec (2.69% on 11 Dec; Daum Finance investor data)",
-    "kr": "KRX 종가 12/14(다음 금융), 전일 종가 ₩180,100. 외국인 지분율 12/14 2.73%(12/11 2.69%, 다음 금융 투자자별 매매)"
+    "en": "KRX close 15 Dec (Daum Finance); prior close ₩190,400. Foreign ownership 2.80% on 15 Dec (2.73% on 14 Dec; Daum Finance investor data)",
+    "kr": "KRX 종가 12/15(다음 금융), 전일 종가 ₩190,400. 외국인 지분율 12/15 2.80%(12/14 2.73%, 다음 금융 투자자별 매매)"
    },
-   "level": "₩137,300 (20-session closing low) / ₩180,100 (11 Dec close) / ₩181,300 (14 Dec low) / ₩190,000 (11 Dec high, retaken) / ₩195,900 (14 Dec high) / ₩198,900 (8 Dec high) / ₩203,500 (3 Dec close, 20-session closing high) — Daum KRX series",
+   "level": "₩137,300 (20-session closing low) / ₩181,300 (14 Dec low) / ₩190,000 (round number) / ₩190,800 (15 Dec open and low) / ₩200,000 (15 Dec close) / ₩202,500 (15 Dec high) / ₩203,500 (3 Dec close, 20-session closing high) / ₩205,500 (20-session high) — Daum KRX series",
    "status": {
-    "en": "Ended a three-day slide: opened ₩182,500, dipped to ₩181,300, reached ₩195,900 and closed +5.72% at ₩190,400 on 101,981 shares (0.55× average). Foreigners bought 21,955 shares, a third straight session, and institutions 12,562; ownership 2.73%, +0.45pp over three sessions on a small base. No new disclosure was found. Back above ₩190,000 on light volume; the FDA review of the SCD411 resubmission and the February 2027 Japan launch remain the drivers.",
-    "kr": "3일 연속 하락을 끊었다. ₩182,500에 출발해 ₩181,300까지 밀렸다가 ₩195,900까지 올랐고 5.72% 오른 ₩190,400에 마감, 거래량 101,981주(평균의 0.55배). 외국인은 21,955주를 사 3거래일 연속 순매수, 기관도 12,562주 순매수. 지분율 2.73%로 낮은 기저에서 3거래일 +0.45%p. 새 공시는 확인되지 않았다. 얇은 거래 속에 ₩190,000을 되찾았다. 핵심 변수는 SCD411 재제출 FDA 심사와 2027년 2월 일본 출시."
+    "en": "The one watchlist name that extended Monday: opened at the ₩190,800 low, reached ₩202,500 and closed +5.04% at ₩200,000 on 122,716 shares (0.65× average). Foreigners bought 9,323 shares — a fourth straight session — and institutions 12,057; ownership 2.80%, +0.52pp over three sessions on a small base. No new disclosure was found. Now just under the ₩203,500 closing high on light volume; the FDA review of the SCD411 resubmission and the February 2027 Japan launch remain the drivers.",
+    "kr": "월요일 반등을 이어간 유일한 관심 종목. 저점 ₩190,800에 출발해 ₩202,500까지 올랐고 5.04% 오른 ₩200,000에 마감, 거래량 122,716주(평균의 0.65배). 외국인은 9,323주를 사 4거래일 연속 순매수, 기관도 12,057주 순매수. 지분율 2.80%로 낮은 기저에서 3거래일 +0.52%p. 새 공시는 확인되지 않았다. 얇은 거래 속에 20거래일 최고 종가 ₩203,500 바로 아래까지 왔다. 핵심 변수는 SCD411 재제출 FDA 심사와 2027년 2월 일본 출시."
+   }
+  },
+  {
+   "name": "ABL Bio (298380)",
+   "name_kr": "에이비엘바이오 (298380)",
+   "priority": "HIGH",
+   "trigger": {
+    "en": "+11.5% over 3 sessions; volume 2.3× 20-session average; foreign ownership +0.40pp over 3 sessions; ABL103 data at SABCS",
+    "kr": "3거래일 +11.5%, 거래량 20거래일 평균의 2.3배, 외국인 지분율 3거래일 +0.40%p, SABCS ABL103 데이터"
+   },
+   "archetype": {
+    "en": "Platform / licensing",
+    "kr": "플랫폼 / 라이선싱"
+   },
+   "driver": {
+    "en": "Bispecific and BBB-shuttle (Grabody) deals; partner and own clinical data — ABL103 (B7-H4×4-1BB) + pembrolizumab + taxane: ORR 75% (6/8) in advanced breast cancer, SABCS 2026 poster (9 Dec, US time); ABL503 (PD-L1×4-1BB) FDA fast track for acral melanoma (7 Dec)",
+    "kr": "이중항체·BBB 셔틀(그랩바디) 기술이전, 파트너 및 자체 임상 데이터 — ABL103(B7-H4×4-1BB)+펨브롤리주맙+탁산 진행성 유방암 ORR 75%(8명 중 6명), SABCS 2026 포스터(미 현지 12/9), ABL503(PD-L1×4-1BB) 말단 흑색종 FDA 패스트트랙(12/7)"
+   },
+   "last": "₩51,900 (−1.14%)",
+   "tag": {
+    "en": "KRX close 15 Dec (Daum Finance); prior close ₩52,500. Foreign ownership 12.45% on 15 Dec (12.07% on 14 Dec; Daum Finance investor data)",
+    "kr": "KRX 종가 12/15(다음 금융), 전일 종가 ₩52,500. 외국인 지분율 12/15 12.45%(12/14 12.07%, 다음 금융 투자자별 매매)"
+   },
+   "level": "₩43,000 (14 Dec open and low) / ₩46,550 (10 Dec close) / ₩48,850 (15 Dec low) / ₩50,000 (round number, 8 Dec close) / ₩51,900 (15 Dec close) / ₩52,500 (14 Dec close, 20-session closing high) / ₩54,900 (15 Dec high, 20-session high) — Daum KRX series",
+   "status": {
+    "en": "Held the data move: opened ₩53,700, made a marginal new high at ₩54,900, traded below ₩50,000 in the afternoon (₩49,950 at 13:57, JobPost) and closed −1.14% at ₩51,900 on 1,434,832 shares (2.3× average). Foreigners sold 368,737 shares and institutions bought 68,664, yet Daum's ownership reading rose 0.38pp to 12.45% — the two series do not reconcile. No disclosure was found. ₩50,000 held on the close; ₩54,900 is the high to clear, ₩48,850 the day's low.",
+    "kr": "데이터 상승분을 지켰다. ₩53,700에 출발해 ₩54,900으로 고점을 소폭 경신한 뒤 오후 한때 ₩50,000을 밑돌았고(13:57 ₩49,950, 잡포스트) 1.14% 내린 ₩51,900에 마감, 거래량 1,434,832주(평균의 2.3배). 외국인 368,737주 순매도, 기관 68,664주 순매수였지만 다음 금융 지분율은 0.38%p 오른 12.45%로 두 수치가 맞지 않는다. 공시는 확인되지 않았다. 종가로 ₩50,000을 지켰다. 넘어야 할 고점은 ₩54,900, 당일 저점은 ₩48,850."
    }
   },
   {
@@ -175,80 +148,53 @@
    "name_kr": "SK하이닉스 (000660)",
    "priority": "HIGH",
    "trigger": {
-    "en": "raised: ₩20tn buyback ends 15 Dec (Market Ink); Micron results 18 Dec KST; foreign ownership −0.26pp over 3 sessions",
-    "kr": "상향: 20조 원 자사주 매입 12/15 종료(마켓잉크), 마이크론 실적 12/18(한국 시간), 외국인 지분율 3거래일 −0.26%p"
+    "en": "−3.02% day; −8.9% over 3 sessions; buyback ended 15 Dec; Micron results 18 Dec KST (2 trading days)",
+    "kr": "일간 −3.02%, 3거래일 −8.9%, 12/15 자사주 매입 종료, 마이크론 실적 12/18(한국 시간, 2거래일)"
    },
    "archetype": {
     "en": "Macro / foreign-flow proxy",
     "kr": "매크로 / 외국인 수급 프록시"
    },
    "driver": {
-    "en": "AI memory demand; Nvidia and Micron read-through (SOX −3.07% on 14 Dec; Micron results 17 Dec 14:30 MT = 06:30 KST 18 Dec, confirmed by Micron); AI-capex funding worries; ₩20tn share buyback ending 15 Dec; foreign flows",
-    "kr": "AI 메모리 수요, 엔비디아·마이크론 연동(12/14 필라델피아 반도체 −3.07%, 마이크론 실적 미 산악시간 12/17 14:30 = 한국 시간 12/18 06:30, 회사 공지 확인), AI 설비투자 자금 우려, 12/15 종료되는 20조 원 자사주 매입, 외국인 수급"
+    "en": "AI memory demand; Nvidia and Micron read-through (Nvidia −3.56% to a 2026 low, Micron +0.49%, SOX −0.52% on 15 Dec; Micron results 17 Dec 14:30 MT = 06:30 KST 18 Dec); AI-capex funding worries; ₩20tn buyback ended 15 Dec, a further ~₩10tn reported as planned; foreign flows",
+    "kr": "AI 메모리 수요, 엔비디아·마이크론 연동(12/15 엔비디아 −3.56% 연중 최저, 마이크론 +0.49%, 필라델피아 반도체 −0.52%, 마이크론 실적 한국 시간 12/18 06:30), AI 설비투자 자금 우려, 12/15 종료된 20조 원 자사주 매입과 보도된 약 10조 원 추가 계획, 외국인 수급"
    },
-   "last": "₩1,191,000 (+2.23%)",
+   "last": "₩1,155,000 (−3.02%)",
    "tag": {
-    "en": "KRX close 14 Dec (Daum Finance); prior close ₩1,165,000. Foreign ownership 49.16% on 14 Dec (49.29% on 11 Dec; Daum Finance investor data)",
-    "kr": "KRX 종가 12/14(다음 금융), 전일 종가 ₩1,165,000. 외국인 지분율 12/14 49.16%(12/11 49.29%, 다음 금융 투자자별 매매)"
+    "en": "KRX close 15 Dec (Daum Finance); prior close ₩1,191,000. Foreign ownership 49.19% on 15 Dec (49.16% on 14 Dec; Daum Finance investor data)",
+    "kr": "KRX 종가 12/15(다음 금융), 전일 종가 ₩1,191,000. 외국인 지분율 12/15 49.19%(12/14 49.16%, 다음 금융 투자자별 매매)"
    },
-   "level": "₩1,022,000 (27 Nov low, 20-session low) / ₩1,163,000 (11 Dec low) / ₩1,185,000 (14 Dec low) / ₩1,198,000 (11 Dec high) / ₩1,223,000 (14 Dec high) / ₩1,250,000 (10 Dec low) / ₩1,337,000 (3 Dec close, 20-session closing high) — Daum KRX series",
+   "level": "₩1,022,000 (27 Nov low, 20-session low) / ₩1,115,000 (15 Dec low) / ₩1,155,000 (15 Dec close) / ₩1,163,000 (11 Dec low, lost) / ₩1,185,000 (14 Dec low) / ₩1,223,000 (14 Dec high) / ₩1,337,000 (3 Dec close, 20-session closing high) — Daum KRX series",
    "status": {
-    "en": "A muted rebound: opened ₩1,202,000, reached ₩1,223,000, faded to ₩1,185,000 and closed +2.23% at ₩1,191,000 on 2,498,736 shares (0.71× average) — the close back under Friday's ₩1,198,000 high. Foreigners bought 91,639 shares, breaking a seven-session selling run, while institutions sold 279,232; ownership 49.16%. The company's ₩20tn second buyback (14.92m shares, about half for shareholder return and half for employee RSUs) had bought 14.05m shares (94.17%) by 11 Dec, with a further 750,000 ordered on 14 Dec, and ends today, about 44 days before its 28 Jan deadline (Market Ink 23:00 KST 14 Dec). Overnight the SOX fell 3.07%. ₩1,163,000–1,185,000 is the floor without the buyback bid; Micron's print early on 18 Dec is the next test.",
-    "kr": "반등 폭은 작았다. ₩1,202,000에 출발해 ₩1,223,000까지 올랐다가 ₩1,185,000으로 밀린 뒤 2.23% 오른 ₩1,191,000에 마감, 거래량 2,498,736주(평균의 0.71배). 종가는 금요일 고점 ₩1,198,000 아래다. 외국인은 91,639주를 사 7거래일 연속 매도를 끊었고 기관은 279,232주 순매도. 지분율 49.16%. 주주환원·임직원 RSU 재원으로 절반씩 나눈 20조 원 규모 2차 자사주 매입(1,492만 주)은 12/11까지 1,405만 주(94.17%)를 채웠고 12/14 75만 주를 추가 주문해, 당초 기한(1/28)보다 약 44일 이른 오늘 종료된다(마켓잉크 12/14 23:00). 밤사이 필라델피아 반도체지수는 −3.07%. 자사주 매수세가 빠진 뒤의 바닥은 ₩1,163,000~1,185,000, 다음 시험대는 12/18 새벽 마이크론 실적."
+    "en": "The buyback's last day: opened ₩1,181,000, reached ₩1,187,000, fell to ₩1,115,000 and closed −3.02% at ₩1,155,000 on 3,236,501 shares (0.94× average) — below the ₩1,163,000 floor flagged yesterday. Foreigners sold 739,419 shares (₩850.4bn, Financial News) and institutions 186,972; ownership 49.19%. The ₩20tn programme finished at about 99% of target, 43 days early; per press a further ~₩10tn of buybacks and cancellation is planned before the year-end dividend, not yet filed (Financial News, 15 Dec). Micron's print early on 18 Dec is the first test without the bid; ₩1,115,000 is the low to hold.",
+    "kr": "자사주 매입 마지막 날. ₩1,181,000에 출발해 ₩1,187,000까지 올랐다가 ₩1,115,000까지 밀린 뒤 3.02% 내린 ₩1,155,000에 마감, 거래량 3,236,501주(평균의 0.94배). 어제 제시한 바닥 ₩1,163,000을 내줬다. 외국인 739,419주(8,504억 원, 파이낸셜뉴스), 기관 186,972주 순매도. 지분율 49.19%. 20조 원 프로그램은 목표의 약 99%를 채우고 기한보다 43일 일찍 끝났다. 보도에 따르면 결산배당 전 약 10조 원 규모의 추가 매입·소각이 계획돼 있으나 아직 공시 전(파이낸셜뉴스 12/15). 매수세가 빠진 뒤 첫 시험대는 12/18 새벽 마이크론 실적, 지켜야 할 저점은 ₩1,115,000."
    }
   },
   {
-   "name": "Alteogen (196170)",
-   "name_kr": "알테오젠 (196170)",
+   "name": "PharmaResearch (214450)",
+   "name_kr": "파마리서치 (214450)",
    "priority": "MEDIUM",
    "trigger": {
-    "en": "+8.42% day; merger effective 29 Dec (10 trading days)",
-    "kr": "일간 +8.42%, 12/29 합병기일(10거래일)"
+    "en": "foreign net buying 6 sessions running; foreign ownership +0.48pp over 3 sessions; −2.73% day",
+    "kr": "외국인 6거래일 연속 순매수, 외국인 지분율 3거래일 +0.48%p, 일간 −2.73%"
    },
    "archetype": {
-    "en": "Platform / royalty",
-    "kr": "플랫폼 / 로열티"
+    "en": "Commercial-stage compounder",
+    "kr": "상업화 단계 컴파운더"
    },
    "driver": {
-    "en": "EU Court of Justice ruling of 10 Dec (Halozyme case): a substance listed as an excipient in the marketing authorisation cannot count as an active ingredient for a supplementary protection certificate — Keytruda SC's EU label lists ALT-B4 as an excipient, so extension beyond the March 2040 patent expiry (at most about 7 months) is in doubt; the base patent term is unchanged (Newsway 11:22 KST 11 Dec). Halozyme v. MSD patent series (German injunction lifted on appeal 19 Nov; Dutch eight-country order still in force; UK trial from 30 Nov; Italy hearing 2 Dec, outcome unreported); $40m Keytruda SC sales milestone (disclosed 26 Nov); Alteogen Biologics merger (29 Dec)",
-    "kr": "12/10 EU 사법재판소 판결(할로자임 사건): 허가서상 첨가제로 분류된 물질은 SPC(특허 존속기간 연장) 심사에서 유효성분으로 볼 수 없다. 키트루다SC 유럽 허가서는 ALT-B4를 첨가제로 기재해, 2040년 3월 특허 만료 이후 최대 7개월가량의 연장 여지가 불투명해졌다. 기본 특허 기간은 변동 없음(뉴스웨이 12/11 11:22). Halozyme–MSD 특허 소송(11/19 독일 가처분 항소심 취소, 네덜란드 8개국 명령 유효, 11/30 영국 본안심리 개시, 12/2 이탈리아 심리 결과 미보도), 키트루다SC 판매 마일스톤 4,000만 달러(11/26 공시), 알테오젠바이오로직스 합병(12/29)"
+    "en": "Earnings revisions — 3Q26 preliminary: revenue ₩171.5bn (+26.7% y/y), operating profit ₩62.6bn (+1.2%); Sangsangin forecasts 4Q revenue ₩179.8bn (+25.4%) and operating profit ₩60.2bn (+16%), with domestic Rejuran growth slowing on competition; aesthetics and cosmetics exports",
+    "kr": "실적 추정치 — 3Q26 잠정 매출 1,715억 원(+26.7% YoY), 영업이익 626억 원(+1.2%). 상상인증권은 4Q 매출 1,798억 원(+25.4%), 영업이익 602억 원(+16%)을 전망하며 경쟁 심화로 국내 리쥬란 성장 둔화를 지적, 에스테틱·화장품 수출"
    },
-   "last": "₩182,900 (+8.42%)",
+   "last": "₩249,500 (−2.73%)",
    "tag": {
-    "en": "KRX close 14 Dec (Daum Finance); prior close ₩168,700. Foreign ownership 16.86% on 14 Dec (16.99% on 11 Dec; Daum Finance investor data)",
-    "kr": "KRX 종가 12/14(다음 금융), 전일 종가 ₩168,700. 외국인 지분율 12/14 16.86%(12/11 16.99%, 다음 금융 투자자별 매매)"
+    "en": "KRX close 15 Dec (Daum Finance); prior close ₩256,500. Foreign ownership 18.05% on 15 Dec (17.93% on 14 Dec; Daum Finance investor data)",
+    "kr": "KRX 종가 12/15(다음 금융), 전일 종가 ₩256,500. 외국인 지분율 12/15 18.05%(12/14 17.93%, 다음 금융 투자자별 매매)"
    },
-   "level": "₩158,400 (20-session low) / ₩167,300 (8 Dec low) / ₩169,500 (14 Dec low) / ₩176,000 (9 Dec low, retaken) / ₩180,100 (10 Dec close) / ₩186,300 (14 Dec high) / ₩193,800 (20-session closing high) / ₩199,900 (20-session high) — Daum KRX series",
+   "level": "₩238,000 (11 Dec low, 20-session low) / ₩240,500 (15 Dec low) / ₩245,000 (8 Dec low) / ₩249,500 (15 Dec close) / ₩256,500 (14 Dec close; 15 Dec open and high) / ₩262,000 (former floor, resistance) / ₩278,500 (27 Nov close, 20-session closing high) — Daum KRX series",
    "status": {
-    "en": "Recovered the EU-ruling loss and more: opened ₩170,300, dipped to ₩169,500, reached ₩186,300 and closed +8.42% at ₩182,900 on 455,576 shares (1.02× average), the Kosdaq's top-weighted gainer (Seoul Shinmun 16:51 KST). Foreigners bought 101,692 shares and institutions 112,388, but Daum's ownership reading fell 0.12pp to 16.86% — the two series again do not reconcile, as on Friday in the other direction. No new disclosure was found; the 10 Dec CJEU SPC ruling and the 2 Dec Italian hearing (outcome still unreported) are unchanged. Back above ₩180,100; ₩186,300 is the high to clear, ₩176,000 the support.",
-    "kr": "EU 판결 이후 낙폭을 넘어서는 반등. ₩170,300에 출발해 ₩169,500까지 밀렸다가 ₩186,300까지 올랐고 8.42% 오른 ₩182,900에 마감, 거래량 455,576주(평균의 1.02배). 코스닥 시총 상위주 중 상승률 최상위권이었다(서울신문 16:51). 외국인 101,692주, 기관 112,388주 동반 순매수였지만 다음 금융 지분율은 0.12%p 내린 16.86%로, 금요일과 반대 방향으로 다시 두 수치가 어긋났다. 새 공시는 없고 12/10 EU 사법재판소 SPC 판결, 결과 미보도인 12/2 이탈리아 심리도 그대로다. ₩180,100을 되찾았다. 넘어야 할 고점은 ₩186,300, 지지선은 ₩176,000."
-   }
-  },
-  {
-   "name": "Samsung Biologics (207940)",
-   "name_kr": "삼성바이오로직스 (207940)",
-   "priority": "MEDIUM",
-   "trigger": {
-    "en": "+5.04% day to a 20-session high; +6.3% over 3 sessions",
-    "kr": "일간 +5.04%로 20거래일 신고가, 3거래일 +6.3%"
-   },
-   "archetype": {
-    "en": "CDMO / capacity",
-    "kr": "CDMO / 캐파"
-   },
-   "driver": {
-    "en": "Contract wins, plant ramp, US tariff/BIOSECURE policy",
-    "kr": "수주, 공장 램프업, 미 관세·BIOSECURE 정책"
-   },
-   "last": "₩1,520,000 (+5.04%)",
-   "tag": {
-    "en": "KRX close 14 Dec (Daum Finance); prior close ₩1,447,000. Foreign ownership 12.52% on 14 Dec (12.51% on 11 Dec; Daum Finance investor data)",
-    "kr": "KRX 종가 12/14(다음 금융), 전일 종가 ₩1,447,000. 외국인 지분율 12/14 12.52%(12/11 12.51%, 다음 금융 투자자별 매매)"
-   },
-   "level": "₩1,391,000 (10 Dec low) / ₩1,431,000 (14 Dec low) / ₩1,449,000–1,456,000 (November highs, cleared) / ₩1,478,000 (10–11 Dec high, cleared) / ₩1,520,000 (14 Dec close and high, 20-session high) — Daum KRX series",
-   "status": {
-    "en": "Broke out and closed on the high: opened ₩1,446,000, dipped to ₩1,431,000 and closed +5.04% at ₩1,520,000, the session and 20-session high, on 58,755 shares (1.03× average). Foreigners bought 4,694 shares and institutions 15,591; ownership 12.52%. No disclosure was found. The close clears both the November highs and the ₩1,478,000 ceiling of the past two sessions; ₩1,478,000 is now the support to hold.",
-    "kr": "돌파 후 고가 마감. ₩1,446,000에 출발해 ₩1,431,000까지 밀렸다가 당일 고가이자 20거래일 신고가인 ₩1,520,000에 5.04% 오른 채 마감, 거래량 58,755주(평균의 1.03배). 외국인 4,694주, 기관 15,591주 순매수. 지분율 12.52%. 공시는 확인되지 않았다. 11월 고점과 최근 이틀의 천장 ₩1,478,000을 모두 넘어섰다. 이제 지켜야 할 지지선은 ₩1,478,000."
+    "en": "Gave back part of Monday: opened at the ₩256,500 high, fell to ₩240,500 and closed −2.73% at ₩249,500 on only 36,547 shares (0.44× average). Foreigners still bought 3,390 shares — a sixth straight session — while institutions sold 3,708; ownership 18.05%, +0.48pp over three sessions. No company disclosure was found. Steady foreign accumulation on thin volume; ₩245,000 is still the line, ₩256,500 the first resistance.",
+    "kr": "월요일 상승분 일부를 반납했다. 고점 ₩256,500에 출발해 ₩240,500까지 밀렸다가 2.73% 내린 ₩249,500에 마감, 거래량은 36,547주(평균의 0.44배)에 그쳤다. 외국인은 3,390주를 사 6거래일 연속 순매수, 기관은 3,708주 순매도. 지분율 18.05%로 3거래일 +0.48%p. 확인된 회사 공시는 없다. 얇은 거래 속 외국인의 꾸준한 매집. 기준선은 여전히 ₩245,000, 첫 저항은 ₩256,500."
    }
   },
   {
@@ -256,8 +202,8 @@
    "name_kr": "셀트리온 (068270)",
    "priority": "MEDIUM",
    "trigger": {
-    "en": "foreign net buying 6+ sessions running (Daum); +4.14% day to a 20-session closing high",
-    "kr": "외국인 6거래일 이상 연속 순매수(다음 금융), 일간 +4.14%로 20거래일 최고 종가"
+    "en": "−5.08% day; volume 1.5× 20-session average; foreigners turned sellers after a 6+ session run",
+    "kr": "일간 −5.08%, 거래량 20거래일 평균의 1.5배, 6거래일 이상 이어진 외국인 순매수 중단"
    },
    "archetype": {
     "en": "Biosimilar commercial",
@@ -267,15 +213,42 @@
     "en": "US/EU launches, pricing, margins; Eyedenzelt (aflibercept) Japan price listing 12 Nov",
     "kr": "미·유럽 출시, 약가, 마진, 아이덴젤트(아플리버셉트) 11/12 일본 약가 등재"
    },
-   "last": "₩226,500 (+4.14%)",
+   "last": "₩215,000 (−5.08%)",
    "tag": {
-    "en": "KRX close 14 Dec (Daum Finance); prior close ₩217,500. Foreign ownership 26.36% on 14 Dec (26.33% on 11 Dec; Daum Finance investor data)",
-    "kr": "KRX 종가 12/14(다음 금융), 전일 종가 ₩217,500. 외국인 지분율 12/14 26.36%(12/11 26.33%, 다음 금융 투자자별 매매)"
+    "en": "KRX close 15 Dec (Daum Finance); prior close ₩226,500. Foreign ownership 26.45% on 15 Dec (26.36% on 14 Dec; Daum Finance investor data)",
+    "kr": "KRX 종가 12/15(다음 금융), 전일 종가 ₩226,500. 외국인 지분율 12/15 26.45%(12/14 26.36%, 다음 금융 투자자별 매매)"
    },
-   "level": "₩199,000 (23 Nov low, 20-session low) / ₩215,500 (3–4 Dec low) / ₩217,000 (11 and 14 Dec low) / ₩222,500 (1–2 Dec close, cleared) / ₩226,500 (14 Dec close, 20-session closing high) / ₩227,500 (3 Dec high, 20-session high) — Daum KRX series",
+   "level": "₩199,000 (23 Nov low, 20-session low) / ₩210,500 (15 Dec low) / ₩215,000 (15 Dec close) / ₩217,000 (11 and 14 Dec low, lost) / ₩222,500 (1–2 Dec close) / ₩226,500 (14 Dec close, 20-session closing high) / ₩227,500 (3 Dec high, 20-session high) — Daum KRX series",
    "status": {
-    "en": "Left the box upward: opened ₩219,000, tested ₩217,000 again and closed +4.14% at ₩226,500, a 20-session closing high, on 561,058 shares (1.20× average). Foreigners bought 134,842 shares — the largest in the run — and institutions 65,180; ownership 26.36%. No new disclosure was found. The close clears ₩222,500; ₩227,500 is the last high in the way.",
-    "kr": "박스권 상단을 뚫었다. ₩219,000에 출발해 ₩217,000을 다시 시험한 뒤 4.14% 오른 ₩226,500에 마감, 20거래일 최고 종가다. 거래량 561,058주(평균의 1.20배). 외국인은 이번 매수 국면 최대인 134,842주, 기관은 65,180주 순매수. 지분율 26.36%. 새 공시는 확인되지 않았다. ₩222,500을 넘어섰고 남은 고점은 ₩227,500."
+    "en": "Monday's breakout failed in a session: opened ₩226,000, touched ₩226,500, fell to ₩210,500 and closed −5.08% at ₩215,000 on 727,848 shares (1.5× average). Foreigners sold 145,234 shares, ending their buying run, and institutions 13,093; Daum's ownership reading nonetheless rose 0.09pp to 26.45%. No new disclosure was found. Back below ₩217,000; ₩210,500 is the day's low to hold.",
+    "kr": "월요일 돌파가 하루 만에 실패했다. ₩226,000에 출발해 ₩226,500을 찍은 뒤 ₩210,500까지 밀렸고 5.08% 내린 ₩215,000에 마감, 거래량 727,848주(평균의 1.5배). 외국인은 145,234주를 팔아 연속 매수가 끊겼고 기관도 13,093주 순매도. 그런데도 다음 금융 지분율은 0.09%p 오른 26.45%. 새 공시는 확인되지 않았다. ₩217,000 아래로 되밀렸다. 지켜야 할 저점은 ₩210,500."
+   }
+  },
+  {
+   "name": "Samsung Biologics (207940)",
+   "name_kr": "삼성바이오로직스 (207940)",
+   "priority": "MEDIUM",
+   "trigger": {
+    "en": "−6.25% day, reversing Monday's breakout",
+    "kr": "일간 −6.25%, 월요일 돌파 되돌림"
+   },
+   "archetype": {
+    "en": "CDMO / capacity",
+    "kr": "CDMO / 캐파"
+   },
+   "driver": {
+    "en": "Contract wins, plant ramp, US tariff/BIOSECURE policy",
+    "kr": "수주, 공장 램프업, 미 관세·BIOSECURE 정책"
+   },
+   "last": "₩1,425,000 (−6.25%)",
+   "tag": {
+    "en": "KRX close 15 Dec (Daum Finance); prior close ₩1,520,000. Foreign ownership 12.52% on 15 Dec (12.52% on 14 Dec; Daum Finance investor data)",
+    "kr": "KRX 종가 12/15(다음 금융), 전일 종가 ₩1,520,000. 외국인 지분율 12/15 12.52%(12/14 12.52%, 다음 금융 투자자별 매매)"
+   },
+   "level": "₩1,260,000 (20-session low) / ₩1,390,000 (15 Dec low) / ₩1,391,000 (10 Dec low) / ₩1,425,000 (15 Dec close) / ₩1,449,000–1,456,000 (November highs, lost) / ₩1,478,000 (10–11 Dec high, lost) / ₩1,520,000 (14 Dec close and high, 20-session high) — Daum KRX series",
+   "status": {
+    "en": "Gave back Monday's breakout and more: opened ₩1,514,000, fell to ₩1,390,000 and closed −6.25% at ₩1,425,000 on 78,009 shares (1.34× average), down as much as 6% intraday with no company news; press cited profit-taking and sector valuation (JKN, 15 Dec). Foreigners sold 21,839 shares, institutions bought 6,491; ownership 12.52%. Back under the November highs and ₩1,478,000; ₩1,390,000 is the low to hold.",
+    "kr": "월요일 돌파분 이상을 반납했다. ₩1,514,000에 출발해 ₩1,390,000까지 밀린 뒤 6.25% 내린 ₩1,425,000에 마감, 거래량 78,009주(평균의 1.34배). 별다른 악재 공시 없이 장중 6%대 하락했고 보도는 차익실현과 업종 밸류에이션 부담을 원인으로 들었다(재경일보 12/15). 외국인 21,839주 순매도, 기관 6,491주 순매수. 지분율 12.52%. 11월 고점과 ₩1,478,000을 다시 내줬다. 지켜야 할 저점은 ₩1,390,000."
    }
   },
   {
@@ -283,8 +256,8 @@
    "name_kr": "유한양행 (000100)",
    "priority": "MEDIUM",
    "trigger": {
-    "en": "+5.77% day",
-    "kr": "일간 +5.77%"
+    "en": "−4.21% day; volume 1.5× 20-session average",
+    "kr": "일간 −4.21%, 거래량 20거래일 평균의 1.5배"
    },
    "archetype": {
     "en": "Royalty / licensed asset",
@@ -294,15 +267,42 @@
     "en": "Lazertinib (Rybrevant combo) sales milestones",
     "kr": "레이저티닙(리브리반트 병용) 매출 마일스톤"
    },
-   "last": "₩80,700 (+5.77%)",
+   "last": "₩77,300 (−4.21%)",
    "tag": {
-    "en": "KRX close 14 Dec (Daum Finance); prior close ₩76,300. Foreign ownership 21.04% on 14 Dec (21.13% on 11 Dec; Daum Finance investor data)",
-    "kr": "KRX 종가 12/14(다음 금융), 전일 종가 ₩76,300. 외국인 지분율 12/14 21.04%(12/11 21.13%, 다음 금융 투자자별 매매)"
+    "en": "KRX close 15 Dec (Daum Finance); prior close ₩80,700. Foreign ownership 21.21% on 15 Dec (21.04% on 14 Dec; Daum Finance investor data)",
+    "kr": "KRX 종가 12/15(다음 금융), 전일 종가 ₩80,700. 외국인 지분율 12/15 21.21%(12/14 21.04%, 다음 금융 투자자별 매매)"
    },
-   "level": "₩74,700 (23 Nov low, 20-session low) / ₩76,200 (11 Dec low) / ₩76,800 (14 Dec low) / ₩77,000 (9 Dec low, retaken) / ₩80,300 (10 Dec high, cleared) / ₩80,800 (14 Dec high) / ₩83,500 (25 Nov close, 20-session closing high) / ₩84,300 (20-session high) — Daum KRX series",
+   "level": "₩74,700 (23 Nov low, 20-session low) / ₩75,800 (15 Dec low) / ₩76,200 (11 Dec low) / ₩77,300 (15 Dec close) / ₩80,700 (14 Dec close) / ₩80,800 (14–15 Dec high) / ₩83,500 (25 Nov close, 20-session closing high) — Daum KRX series",
    "status": {
-    "en": "Recovered all of Friday and more: opened ₩77,000, dipped to ₩76,800 and closed +5.77% at ₩80,700, near the ₩80,800 high, on 263,599 shares (1.15× average). Foreigners bought 87,355 shares and institutions 55,788; Daum's ownership reading fell 0.09pp to 21.04%, again out of step with the net buying. No new disclosure was found. Above ₩80,300 now; ₩83,500 is the next level, ₩77,000 the support.",
-    "kr": "금요일 낙폭을 모두 되찾았다. ₩77,000에 출발해 ₩76,800까지 밀렸다가 고점 ₩80,800 부근인 ₩80,700에 5.77% 오른 채 마감, 거래량 263,599주(평균의 1.15배). 외국인 87,355주, 기관 55,788주 순매수. 다음 금융 지분율은 0.09%p 내린 21.04%로 이번에도 순매수와 엇갈렸다. 새 공시는 확인되지 않았다. ₩80,300 위로 올라섰다. 다음 레벨은 ₩83,500, 지지선은 ₩77,000."
+    "en": "Monday's gain undone: opened ₩80,200, touched ₩80,800, fell to ₩75,800 and closed −4.21% at ₩77,300 on 353,647 shares (1.5× average). Foreigners sold 130,562 shares and institutions 13,232, while Daum's ownership reading rose 0.17pp to 21.21% — again out of step with the net flow. No new disclosure was found. ₩76,200 is the support, ₩80,800 the ceiling.",
+    "kr": "월요일 상승분을 되돌렸다. ₩80,200에 출발해 ₩80,800을 찍은 뒤 ₩75,800까지 밀렸고 4.21% 내린 ₩77,300에 마감, 거래량 353,647주(평균의 1.5배). 외국인 130,562주, 기관 13,232주 순매도였지만 다음 금융 지분율은 0.17%p 오른 21.21%로 이번에도 순매매와 엇갈렸다. 새 공시는 확인되지 않았다. 지지선은 ₩76,200, 천장은 ₩80,800."
+   }
+  },
+  {
+   "name": "Alteogen (196170)",
+   "name_kr": "알테오젠 (196170)",
+   "priority": "MEDIUM",
+   "trigger": {
+    "en": "foreign ownership +0.34pp over 3 sessions; merger effective 29 Dec (8 trading days)",
+    "kr": "외국인 지분율 3거래일 +0.34%p, 12/29 합병기일(8거래일)"
+   },
+   "archetype": {
+    "en": "Platform / royalty",
+    "kr": "플랫폼 / 로열티"
+   },
+   "driver": {
+    "en": "EU Court of Justice ruling of 10 Dec (Halozyme case): a substance listed as an excipient in the marketing authorisation cannot count as an active ingredient for a supplementary protection certificate — Keytruda SC's EU label lists ALT-B4 as an excipient, so extension beyond the March 2040 patent expiry (at most about 7 months) is in doubt; the base patent term is unchanged (Newsway 11:22 KST 11 Dec). Halozyme v. MSD patent series (German injunction lifted on appeal 19 Nov; Dutch eight-country order still in force; UK trial from 30 Nov; Italy hearing 2 Dec, outcome unreported); $40m Keytruda SC sales milestone (disclosed 26 Nov); Alteogen Biologics merger (29 Dec)",
+    "kr": "12/10 EU 사법재판소 판결(할로자임 사건): 허가서상 첨가제로 분류된 물질은 SPC(특허 존속기간 연장) 심사에서 유효성분으로 볼 수 없다. 키트루다SC 유럽 허가서는 ALT-B4를 첨가제로 기재해, 2040년 3월 특허 만료 이후 최대 7개월가량의 연장 여지가 불투명해졌다. 기본 특허 기간은 변동 없음(뉴스웨이 12/11 11:22). Halozyme–MSD 특허 소송(11/19 독일 가처분 항소심 취소, 네덜란드 8개국 명령 유효, 11/30 영국 본안심리 개시, 12/2 이탈리아 심리 결과 미보도), 키트루다SC 판매 마일스톤 4,000만 달러(11/26 공시), 알테오젠바이오로직스 합병(12/29)"
+   },
+   "last": "₩179,300 (−1.97%)",
+   "tag": {
+    "en": "KRX close 15 Dec (Daum Finance); prior close ₩182,900. Foreign ownership 17.08% on 15 Dec (16.86% on 14 Dec; Daum Finance investor data)",
+    "kr": "KRX 종가 12/15(다음 금융), 전일 종가 ₩182,900. 외국인 지분율 12/15 17.08%(12/14 16.86%, 다음 금융 투자자별 매매)"
+   },
+   "level": "₩158,400 (20-session low) / ₩169,500 (14 Dec low) / ₩171,000 (15 Dec low) / ₩176,000 (9 Dec low) / ₩179,300 (15 Dec close) / ₩180,100 (10 Dec close, lost) / ₩185,600–186,300 (15 and 14 Dec highs) / ₩193,800 (20-session closing high) — Daum KRX series",
+   "status": {
+    "en": "Held most of Monday's rebound: opened ₩182,900, reached ₩185,600, fell to ₩171,000 and closed −1.97% at ₩179,300 on 360,533 shares (0.79× average). Foreigners sold 48,184 shares and institutions 29,729, yet Daum's ownership reading rose 0.22pp to 17.08% — the series keep diverging. No new disclosure was found; the 10 Dec CJEU SPC ruling and the 2 Dec Italian hearing (outcome still unreported) are unchanged. ₩176,000 is the support, ₩186,300 the high to clear.",
+    "kr": "월요일 반등분 대부분을 지켰다. ₩182,900에 출발해 ₩185,600까지 올랐다가 ₩171,000까지 밀린 뒤 1.97% 내린 ₩179,300에 마감, 거래량 360,533주(평균의 0.79배). 외국인 48,184주, 기관 29,729주 순매도였지만 다음 금융 지분율은 0.22%p 오른 17.08%로 수치 간 괴리가 이어졌다. 새 공시는 없고 12/10 EU 사법재판소 SPC 판결, 결과 미보도인 12/2 이탈리아 심리도 그대로다. 지지선은 ₩176,000, 넘어야 할 고점은 ₩186,300."
    }
   },
   {
@@ -310,8 +310,8 @@
    "name_kr": "HLB (028300)",
    "priority": "MEDIUM",
    "trigger": {
-    "en": "foreign ownership +0.27pp over 3 sessions (Daum)",
-    "kr": "외국인 지분율 3거래일 +0.27%p(다음 금융)"
+    "en": "foreign ownership +0.40pp over 3 sessions (Daum)",
+    "kr": "외국인 지분율 3거래일 +0.40%p(다음 금융)"
    },
    "archetype": {
     "en": "Binary event",
@@ -321,15 +321,15 @@
     "en": "FDA review of rivoceranib + camrelizumab (liver cancer) — PDUFA goal 9 Apr 2027 (Hankyung, 4 Nov); absorption of HLB Life Science (shareholder meeting 30 Mar 2027)",
     "kr": "리보세라닙+캄렐리주맙(간암) FDA 심사 — PDUFA 목표일 2027년 4월 9일(한국경제 11/4), HLB생명과학 흡수합병(2027년 3월 30일 주총)"
    },
-   "last": "₩27,550 (+2.23%)",
+   "last": "₩27,600 (+0.18%)",
    "tag": {
-    "en": "KRX close 14 Dec (Daum Finance); prior close ₩26,950. Foreign ownership 13.24% on 14 Dec (13.38% on 11 Dec; Daum Finance investor data)",
-    "kr": "KRX 종가 12/14(다음 금융), 전일 종가 ₩26,950. 외국인 지분율 12/14 13.24%(12/11 13.38%, 다음 금융 투자자별 매매)"
+    "en": "KRX close 15 Dec (Daum Finance); prior close ₩27,550. Foreign ownership 13.36% on 15 Dec (13.24% on 14 Dec; Daum Finance investor data)",
+    "kr": "KRX 종가 12/15(다음 금융), 전일 종가 ₩27,550. 외국인 지분율 12/15 13.36%(12/14 13.24%, 다음 금융 투자자별 매매)"
    },
-   "level": "₩26,300 (20-session low) / ₩26,750 (14 Dec low; 23 Nov close, 20-session closing low) / ₩27,550 (8 Dec low; 14 Dec close and high) / ₩28,800 (10 Dec high) / ₩29,000 (26 Nov and 8 Dec close) / ₩31,700 (27 Nov close, 20-session closing high) — Daum KRX series",
+   "level": "₩26,300 (20-session low) / ₩26,750 (14 Dec low; 20-session closing low) / ₩26,900 (15 Dec low) / ₩27,600 (15 Dec close) / ₩27,800 (15 Dec high) / ₩28,800 (10 Dec high) / ₩31,700 (27 Nov close, 20-session closing high) — Daum KRX series",
    "status": {
-    "en": "Tested the floor and recovered: opened ₩27,200, dipped to ₩26,750 and closed +2.23% at ₩27,550, the session high, on 328,124 shares (0.66× average) — the weakest gain among the biotech names. Foreigners bought 11,557 shares and institutions sold 23,838; ownership 13.24%. No new disclosure was found; the FDA goal date of 9 Apr 2027 is unchanged. ₩26,750 held; ₩27,550 was retaken on the close.",
-    "kr": "바닥을 시험한 뒤 회복했다. ₩27,200에 출발해 ₩26,750까지 밀렸다가 당일 고가인 ₩27,550에 2.23% 오른 채 마감, 거래량 328,124주(평균의 0.66배). 바이오 종목 중 반등 폭이 가장 작았다. 외국인 11,557주 순매수, 기관 23,838주 순매도. 지분율 13.24%. 새 공시는 없고 FDA 목표일(2027년 4월 9일)도 그대로다. ₩26,750을 지켰고 종가로 ₩27,550을 되찾았다."
+    "en": "Flat in a falling market: opened ₩27,300, ranged ₩26,900–27,800 and closed +0.18% at ₩27,600 on 277,039 shares (0.56× average). Foreigners sold 21,409 shares and institutions bought 11,711; ownership 13.36%. No new disclosure was found; the FDA goal date of 9 Apr 2027 is unchanged. ₩26,750 is the floor; ₩28,800 the next level.",
+    "kr": "하락장 속 보합. ₩27,300에 출발해 ₩26,900~27,800 사이에서 움직인 끝에 0.18% 오른 ₩27,600에 마감, 거래량 277,039주(평균의 0.56배). 외국인 21,409주 순매도, 기관 11,711주 순매수. 지분율 13.36%. 새 공시는 없고 FDA 목표일(2027년 4월 9일)도 그대로다. 바닥은 ₩26,750, 다음 레벨은 ₩28,800."
    }
   },
   {
@@ -343,51 +343,19 @@
     "en": "Foreign net flow × won",
     "kr": "외국인 수급 × 원화"
    },
-   "last": "734.17 (+3.71%)",
+   "last": "740.52 (+0.86%)",
    "tag": {
-    "en": "KRX close 14 Dec (Seoul Shinmun 16:51 KST; Daum Finance; +26.29pt)",
-    "kr": "KRX 종가 12/14(서울신문 16:51, 다음 금융, +26.29p)"
+    "en": "KRX close 15 Dec (Daum Finance; Hankyung 15:55 KST; +6.35pt)",
+    "kr": "KRX 종가 12/15(다음 금융, 한국경제 15:55, +6.35p)"
    },
-   "level": "700 (round number) / 707.88 (11 Dec close) / 720.87 (14 Dec low) / 729.53 (8 Dec close) / 734.17 (14 Dec close) / 736.87 (14 Dec high) / 746.43 (10 Dec high)",
+   "level": "700 (round number) / 707.88 (11 Dec close) / 720.87 (14 Dec low) / 734.17 (14 Dec close) / 740.52 (15 Dec close) / 746.43 (10 Dec high)",
    "status": {
-    "en": "Opened 722.30, never went below 720.87 and closed near the high at 734.17 (+26.29pt, +3.71%), with 1,278 issues up, 394 down and nine at the upper limit (Seoul Shinmun). Daum shows foreigners +₩144.0bn, institutions +₩88.2bn and individuals −₩211.3bn (Digital Daily: +₩143.5bn / +₩84.7bn / −₩222.2bn); turnover about ₩6.81tn on Daum. Biotech and batteries led (Alteogen +8.42%, Sam Chun Dang +5.72%, EcoPro BM +5.25%). 721 was retaken; 746 is the next level, 708 the support.",
-    "kr": "722.30에 출발해 720.87 아래로 내려가지 않았고 고점 부근인 734.17(+26.29p, +3.71%)로 마감했다. 상승 1,278·하락 394 종목, 상한가 9개(서울신문). 다음 금융 기준 외국인 +1,440억·기관 +882억·개인 −2,113억 원(디지털데일리: +1,435억/+847억/−2,222억 원), 거래대금 약 6조8,100억 원(다음 금융). 바이오와 2차전지가 주도했다(알테오젠 +8.42%, 삼천당제약 +5.72%, 에코프로비엠 +5.25%). 721을 되찾았고 다음 레벨은 746, 지지선은 708."
+    "en": "Turned positive from an early decline and closed +6.35pt (+0.86%) at 740.52 while the KOSPI fell 2.36% (Hankyung). Daum shows foreigners −₩134.0bn, institutions +₩111.8bn and individuals +₩38.3bn; turnover about ₩7.21tn. Robotics and stablecoin themes led (Rainbow Robotics +7.98%), while biotech was mixed (Alteogen −1.97%, ABL Bio −1.14%, Sam Chun Dang +5.04%; LC News). Foreigners turned sellers again after Monday. 746 is the next level, 734 the support.",
+    "kr": "장 초반 하락에서 상승 전환해 6.35p(0.86%) 오른 740.52로 마감, 코스피 −2.36%와 대조를 이뤘다(한국경제). 다음 금융 기준 외국인 −1,340억·기관 +1,118억·개인 +383억 원, 거래대금 약 7조2,100억 원. 로봇·스테이블코인 테마가 주도했고(레인보우로보틱스 +7.98%) 바이오는 엇갈렸다(알테오젠 −1.97%, 에이비엘바이오 −1.14%, 삼천당제약 +5.04%, 라이센스뉴스). 외국인은 하루 만에 다시 매도로 돌아섰다. 다음 레벨은 746, 지지선은 734."
    }
   }
  ],
  "catalysts": [
-  {
-   "date": "2026-12-15",
-   "event": {
-    "en": "US November PPI (08:30 ET; 22:30 KST 15 Dec)",
-    "kr": "미국 11월 생산자물가(PPI, 미 동부 08:30, 한국 시간 12/15 22:30)"
-   },
-   "scope": {
-    "en": "All markets",
-    "kr": "전 시장"
-   },
-   "why": {
-    "en": "Per the BLS 2026 release schedule (Tuesday 15 Dec). Headline expected at 5.8% y/y vs 6.5% in October (Etoday, 14 Dec). With a January hike now priced at 82.7% (CME FedWatch, 14 Dec, via MarketSpeaker) and the dollar index near a 21-month high, producer prices are the next input to that decision",
-    "kr": "BLS 2026년 발표 일정 기준(12/15 화). 헤드라인 예상치는 전년 대비 5.8%, 10월은 6.5%(이투데이 12/14). 1월 인상 확률이 82.7%(CME 페드워치 12/14, MarketSpeaker 인용)로 높아지고 달러인덱스가 21개월 최고 부근인 상황에서 다음 결정에 들어갈 물가 자료"
-   },
-   "priority": "MEDIUM"
-  },
-  {
-   "date": "2026-12-15",
-   "event": {
-    "en": "SK hynix ₩20tn share buyback ends",
-    "kr": "SK하이닉스 20조 원 자사주 매입 종료"
-   },
-   "scope": {
-    "en": "Korea / memory",
-    "kr": "한국 / 메모리"
-   },
-   "why": {
-    "en": "94.17% of the 14.92m-share target was bought by 11 Dec and 750,000 more shares were ordered on 14 Dec; the programme ends about 44 days before its 28 Jan deadline after the daily limit was raised to 700,000 shares from 30 Nov (Market Ink 23:00 KST 14 Dec). Removes a bid of roughly ₩800bn a day that had absorbed foreign selling; per press, not yet checked against the DART completion filing",
-    "kr": "12/11까지 목표 1,492만 주의 94.17%를 사들였고 12/14 75만 주를 추가 주문했다. 11/30부터 하루 매수 한도가 70만 주로 늘면서 기한(1/28)보다 약 44일 일찍 끝난다(마켓잉크 12/14 23:00). 외국인 매도를 받아내던 하루 8,000억 원 안팎의 매수세가 사라진다. 언론 기준이며 DART 완료 공시 대조 전"
-   },
-   "priority": "HIGH"
-  },
   {
    "date": "2026-12-17",
    "event": {
@@ -399,8 +367,8 @@
     "kr": "한국 / 메모리"
    },
    "why": {
-    "en": "Date confirmed by Micron's 19 Nov announcement. The direct read on whether AI data-centre funding stress is reaching memory contracts — the question behind the SOX's 3.07% fall on 14 Dec and seven sessions of foreign KOSPI selling — and the first test of SK hynix without its buyback bid. Guidance: revenue about $61.5bn ± $1.5bn, non-GAAP EPS $38.15 ± $1",
-    "kr": "마이크론 11/19 공지로 일정 확인. AI 데이터센터 자금 불안이 메모리 계약까지 번졌는지 직접 확인할 자리다. 12/14 필라델피아 반도체지수 3.07% 하락과 외국인 7거래일 코스피 매도의 배경이 된 질문이고, 자사주 매수세가 빠진 SK하이닉스의 첫 시험대. 가이던스는 매출 약 615억 달러(±15억), 비GAAP EPS $38.15(±$1)"
+    "en": "Date confirmed by Micron's 19 Nov announcement. The first read on memory demand after the SK hynix buyback ended and foreigners sold ₩850bn of the stock on 15 Dec; Nvidia closed at a 2026 low the same night while Micron rose 0.49%. Guidance: revenue about $61.5bn ± $1.5bn, non-GAAP EPS $38.15 ± $1",
+    "kr": "마이크론 11/19 공지로 일정 확인. SK하이닉스 자사주 매입이 끝나고 외국인이 12/15 하루에만 8,500억 원어치를 판 뒤 처음 나오는 메모리 수요 확인 지표다. 같은 날 밤 엔비디아는 연중 최저로 마감했고 마이크론은 0.49% 올랐다. 가이던스는 매출 약 615억 달러(±15억), 비GAAP EPS $38.15(±$1)"
    },
    "priority": "HIGH"
   },
@@ -431,8 +399,8 @@
     "kr": "알테오젠"
    },
    "why": {
-    "en": "Corporate-structure change; dated per press, not yet checked against DART. A correction filing on 7 Dec (ratio 1:0.1679581; JobPost 14:05 KST 10 Dec) did not report a timetable change. Separately, the EU Court of Justice ruled on 10 Dec that an excipient cannot be an active ingredient for SPC purposes, narrowing any Keytruda SC extension past March 2040 (Newsway, 11 Dec); the outcome of the 2 Dec Italian injunction hearing had still not been reported as of 15 Dec",
-    "kr": "지배구조 변화 이벤트. 일정은 언론 기준이며 DART 대조 전. 12/7 정정 공시(합병비율 1:0.1679581, 잡포스트 12/10 14:05)에서 일정 변경은 보도되지 않았다. 별개로 EU 사법재판소가 12/10 첨가제는 SPC 심사에서 유효성분이 될 수 없다고 판결해 키트루다SC의 2040년 3월 이후 연장 여지가 좁아졌다(뉴스웨이 12/11). 12/2 이탈리아 가처분 심리 결과는 12/15 기준 여전히 보도되지 않았다"
+    "en": "Corporate-structure change; dated per press, not yet checked against DART. A correction filing on 7 Dec (ratio 1:0.1679581; JobPost 14:05 KST 10 Dec) did not report a timetable change. Separately, the EU Court of Justice ruled on 10 Dec that an excipient cannot be an active ingredient for SPC purposes, narrowing any Keytruda SC extension past March 2040 (Newsway, 11 Dec); the outcome of the 2 Dec Italian injunction hearing had still not been reported as of 16 Dec",
+    "kr": "지배구조 변화 이벤트. 일정은 언론 기준이며 DART 대조 전. 12/7 정정 공시(합병비율 1:0.1679581, 잡포스트 12/10 14:05)에서 일정 변경은 보도되지 않았다. 별개로 EU 사법재판소가 12/10 첨가제는 SPC 심사에서 유효성분이 될 수 없다고 판결해 키트루다SC의 2040년 3월 이후 연장 여지가 좁아졌다(뉴스웨이 12/11). 12/2 이탈리아 가처분 심리 결과는 12/16 기준 여전히 보도되지 않았다"
    },
    "priority": "MEDIUM"
   },
@@ -447,8 +415,8 @@
     "kr": "한국"
    },
    "why": {
-    "en": "Date set by the Board on 29 Oct (SBS Biz). With the Fed hiking and the won near 1,328, the question is whether the BoK has to lean against rate-differential pressure; dated per press, not verified against the BoK calendar page",
-    "kr": "금통위가 10/29 의결한 2027년 일정 기준(SBS Biz). 연준이 인상을 이어가고 원/달러가 1,328원 안팎인 상황에서 금리차 압력에 대응할지가 관건. 언론 기준이며 한국은행 일정 페이지 대조 전"
+    "en": "Date set by the Board on 29 Oct (SBS Biz). With the Fed hiking and the won at 1,344 after a 22-won fall on 15 Dec, the question is whether the BoK has to lean against rate-differential pressure; dated per press, not verified against the BoK calendar page",
+    "kr": "금통위가 10/29 의결한 2027년 일정 기준(SBS Biz). 연준이 인상을 이어가고 원/달러가 12/15 하루 22원 뛰어 1,344원에 이른 상황에서 금리차 압력에 대응할지가 관건. 언론 기준이며 한국은행 일정 페이지 대조 전"
    },
    "priority": "MEDIUM"
   },
@@ -463,8 +431,8 @@
     "kr": "전 시장"
    },
    "why": {
-    "en": "Dates per the Federal Reserve's 2027 meeting calendar (tentative until confirmed at the prior meeting). Futures price about an 80% chance of a third 25bp hike (80.4% per Sisa Journal-e, 11 Dec), and Chicago Fed President Goolsbee says disinflation has stalled — the decision that sets whether Friday's bid for long Treasuries can last",
-    "kr": "연준 2027년 회의 일정 기준(직전 회의 확정 전까지 잠정). 선물시장은 세 번째 25bp 인상 확률을 80% 안팎으로 반영(시사저널e 12/11 기준 80.4%)했고, 굴스비 시카고 연은 총재는 물가 둔화가 멈췄다고 말했다. 금요일 장기채 매수세가 이어질 수 있을지 가를 결정"
+    "en": "Dates per the Federal Reserve's 2027 meeting calendar (tentative until confirmed at the prior meeting). Futures price an 82.7% chance of a third 25bp hike (CME FedWatch, per Newspim 16 Dec); November core PPI rose 0.4% against 0.2% expected and New York Fed President Williams said rates need to rise further next year",
+    "kr": "연준 2027년 회의 일정 기준(직전 회의 확정 전까지 잠정). 선물시장은 세 번째 25bp 인상 확률을 82.7%로 반영(CME 페드워치, 뉴스핌 12/16 인용). 11월 근원 PPI는 예상치 0.2%를 웃도는 0.4% 상승했고, 윌리엄스 뉴욕 연은 총재는 내년 추가 인상이 필요하다고 밝혔다"
    },
    "priority": "MEDIUM"
   },
@@ -503,48 +471,56 @@
  ],
  "sources": [
   {
-   "label": "Etoday — 뉴욕증시, 기술주ㆍ금융주 동반 부진에 하락⋯나스닥 1.18%↓, 15 Dec 2026 (06:10 KST)",
-   "url": "https://www.etoday.co.kr/news/view/2660756"
+   "label": "Newspim — 뉴욕증시, 오라클 급등에도 연준 긴축 우려에 하락…다우 1.62%↓, 16 Dec 2026 (06:25 KST)",
+   "url": "https://newspim.com/news/view/20261216000049"
   },
   {
-   "label": "News1 — [뉴욕마감] 나스닥 1.2% 하락…AI 투자 불안에 기술주·은행주 동반 하락, 15 Dec 2026 (06:30 KST)",
-   "url": "https://www.news1.kr/world/international-economy/6386686"
+   "label": "Newsis — 美 11월 생산자물가지수 전월비 0.1% ↓…에너지 가격 하락 영향, 15 Dec 2026 (23:20 KST)",
+   "url": "https://newsis.com/view/NISX20261215_0003910439"
   },
   {
-   "label": "The Circuitry (citing CNBC) — Brent settles at $84.78 and WTI at $77.52 near four-month lows, 14 Dec 2026",
-   "url": "https://thecircuitry.to/article/brent-settles-at-8478-and-wti-at-7752-near-four-month-lows-mxnshi1a"
+   "label": "SBS — WTI 76달러·브렌트유 83달러…국제유가 8월 초 이후 최저, 16 Dec 2026",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894862"
   },
   {
-   "label": "MarketSpeaker — Dollar rises as January Fed hike bets top 82%, 14 Dec 2026 (20:54 UTC)",
-   "url": "https://marketspeaker.com/briefs/dollar-dxy-january-fed-hike-odds-82-percent/"
+   "label": "Hankyung — 외국인 2.8조 매도에 코스피 5010선 마감…코스닥은 상승 전환, 15 Dec 2026 (15:55 KST)",
+   "url": "https://www.hankyung.com/article/202612151502i"
   },
   {
-   "label": "Digital Daily — 코스피 팔고 코스닥 담은 외국인…코스피 1.3%·코스닥 3.7% 상승 마감, 14 Dec 2026 (18:11 KST)",
-   "url": "https://www.ddaily.co.kr/page/view/2026121416011562101"
+   "label": "LC News — [마감시황] 코스피, 121.20포인트(-2.36%) 내린 5010.04 마감, 15 Dec 2026 (15:57 KST)",
+   "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=213122"
   },
   {
-   "label": "Seoul Shinmun — [마감시황] 코스닥 734.17로 3.71% 급등 마감…외국인·기관 동반 매수, 14 Dec 2026 (16:51 KST)",
-   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/14/20261214500236"
+   "label": "News1 — 달러·원 환율 1344.4원 마감…강달러·외인 이탈에 22.1원↑, 15 Dec 2026",
+   "url": "https://www.news1.kr/finance/market-exr/6387707"
+  },
+  {
+   "label": "Financial News — 外人, 이달 삼전·닉스 6兆 넘게 팔았다…수급 공백 어쩌나, 15 Dec 2026 (16:33 KST)",
+   "url": "https://www.fnnews.com/news/202612151633539974"
+  },
+  {
+   "label": "Financial News — 20조 자사주 매입 '끝'…SK하이닉스, 수급 공백 우려에 주가 어디로, 15 Dec 2026 (10:02 KST)",
+   "url": "https://www.fnnews.com/news/202612151002239450"
+  },
+  {
+   "label": "JKN (재경일보) — [특징주] 삼성바이오로직스, 장중 6%대 약세 기록, 15 Dec 2026",
+   "url": "https://news.jkn.co.kr/post/1166639"
+  },
+  {
+   "label": "JobPost — 에이비엘바이오 장중 5만원 하회…고점과 4950원 차이, 15 Dec 2026",
+   "url": "https://job-post.co.kr/news/articleView.html?idxno=245355"
+  },
+  {
+   "label": "Longbridge (Zhitong) — Market Close: Hang Seng Index falls 206 points to 22,126; tech stocks lead decline, 15 Dec 2026",
+   "url": "https://longbridge.com/en/news/308773827"
+  },
+  {
+   "label": "ad-hoc-news — Hang Seng closes 0.92% lower as AI fears hit tech shares, 15 Dec 2026",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-92-prozent-lower-as-ai-fears-hit-tech-shares/70674527"
   },
   {
    "label": "Market Ink — SK하이닉스 20조 자사주 매입 15일 종료…하루 8000억 매수세 사라진다, 14 Dec 2026 (23:00 KST)",
    "url": "https://www.market-ink.co.kr/news/articleView.html?idxno=16931"
-  },
-  {
-   "label": "Biotimes — [특징주] 에이비엘바이오, 유방암 병용임상 효과 확인으로 22.52% 급등, 14 Dec 2026 (18:58 KST)",
-   "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36952"
-  },
-  {
-   "label": "Newspim — [특징주] 제약·바이오株 동반 반등…에이비엘바이오 24%↑, 14 Dec 2026 (14:04 KST)",
-   "url": "https://newspim.com/news/view/20261214000843"
-  },
-  {
-   "label": "Medipana — [주가] 12월 14일 주요 제약·바이오·기기 5% 변동 현황, 14 Dec 2026",
-   "url": "https://medipana.com/news/articleView.html?idxno=424081"
-  },
-  {
-   "label": "ad-hoc-news — Hang Seng closes 0.47% higher at 22,332.37 on Monday, 14 Dec 2026",
-   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-47-prozent-higher-at-22-332-37-on-monday/70670819"
   },
   {
    "label": "Micron — Micron Technology to report fiscal first quarter results on December 17, 2026 (19 Nov 2026)",
@@ -553,10 +529,6 @@
   {
    "label": "Bank of Japan — Monetary Policy Meeting schedule (December 2026: 17–18 Dec)",
    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
-  },
-  {
-   "label": "Etoday — [오늘의 투자전략] 코스피, 급락분 만회 시도 전망⋯마이크론 실적ㆍSK하이닉스 수급 주목, 14 Dec 2026 (07:55 KST)",
-   "url": "https://www.etoday.co.kr/news/view/2660246"
   },
   {
    "label": "Newsway — 미국선 유효성분, 유럽선 첨가제···알테오젠 키트루다SC '추가 보호' 길 좁아졌다, 11 Dec 2026 (11:22 KST)",
@@ -579,19 +551,15 @@
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   },
   {
-   "label": "US Bureau of Labor Statistics — release schedule, December 2026 (PPI 15 Dec)",
-   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-  },
-  {
-   "label": "US Treasury — daily par yield curve, through 14 Dec 2026",
+   "label": "US Treasury — daily par yield curve, through 15 Dec 2026",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
   },
   {
-   "label": "Alpha Vantage — end-of-day quotes SPY, XBI, EWY, TLT, UUP, 14 Dec 2026 (fetched at writing); data/latest.json 14 Dec 19:07 KST snapshot",
+   "label": "Alpha Vantage — end-of-day quotes SPY, XBI, EWY, 15 Dec 2026 (fetched at writing); data/latest.json 16 Dec 01:09 KST snapshot",
    "url": "https://www.alphavantage.co/documentation/#latestprice"
   },
   {
-   "label": "Daum Finance — KOSPI/KOSDAQ investor flows; KRX daily quotes and foreign ownership for the nine watchlist names, 14 Dec 2026",
+   "label": "Daum Finance — KOSPI/KOSDAQ investor flows; KRX daily quotes and foreign ownership for the nine watchlist names, 15 Dec 2026",
    "url": "https://finance.daum.net/quotes/A000660"
   }
  ]

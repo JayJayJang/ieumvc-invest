@@ -1,15 +1,11 @@
 {
- "as_of": "2026-12-16T18:55+09:00",
+ "as_of": "2026-12-17T11:40+09:00",
  "source": "Alpha Vantage \u2014 FRED 10Y CMT (daily), FX daily USD/KRW, EIA Brent (daily), end-of-day quotes; fetched by the workflow",
  "series": {
   "ust10y": {
    "label": "US 10Y Treasury yield",
    "unit": "%",
    "points": [
-    {
-     "date": "2025-12-01",
-     "value": 4.09
-    },
     {
      "date": "2025-12-02",
      "value": 4.09
@@ -1045,6 +1041,10 @@
     {
      "date": "2026-12-14",
      "value": 4.86
+    },
+    {
+     "date": "2026-12-15",
+     "value": 4.84
     }
    ]
   },
@@ -1052,10 +1052,6 @@
    "label": "USD/KRW",
    "unit": "KRW",
    "points": [
-    {
-     "date": "2026-07-29",
-     "value": 1442.09
-    },
     {
      "date": "2026-07-30",
      "value": 1423.12
@@ -1451,6 +1447,10 @@
     {
      "date": "2026-12-15",
      "value": 1339.7
+    },
+    {
+     "date": "2026-12-16",
+     "value": 1354.69
     }
    ]
   },
@@ -1458,26 +1458,6 @@
    "label": "Brent crude",
    "unit": "USD/bbl",
    "points": [
-    {
-     "date": "2025-11-28",
-     "value": 64.07
-    },
-    {
-     "date": "2025-12-01",
-     "value": 64.22
-    },
-    {
-     "date": "2025-12-02",
-     "value": 63.37
-    },
-    {
-     "date": "2025-12-03",
-     "value": 63.75
-    },
-    {
-     "date": "2025-12-04",
-     "value": 64.15
-    },
     {
      "date": "2025-12-05",
      "value": 64.42
@@ -2497,6 +2477,26 @@
     {
      "date": "2026-12-08",
      "value": 101.36
+    },
+    {
+     "date": "2026-12-09",
+     "value": 95.7
+    },
+    {
+     "date": "2026-12-10",
+     "value": 90.83
+    },
+    {
+     "date": "2026-12-11",
+     "value": 84.37
+    },
+    {
+     "date": "2026-12-14",
+     "value": 84.28
+    },
+    {
+     "date": "2026-12-15",
+     "value": 83.33
     }
    ]
   }
@@ -2505,42 +2505,42 @@
   {
    "symbol": "SPY",
    "name": "S&P 500 (US beta)",
-   "price": 688.57,
-   "change_pct": -1.2704,
-   "prev_close": 697.43,
-   "day": "2026-12-15"
+   "price": 696.15,
+   "change_pct": 1.1008,
+   "prev_close": 688.57,
+   "day": "2026-12-16"
   },
   {
    "symbol": "XBI",
    "name": "US biotech (XBI)",
-   "price": 155.01,
-   "change_pct": -0.5645,
-   "prev_close": 155.89,
-   "day": "2026-12-15"
+   "price": 156.5,
+   "change_pct": 0.9612,
+   "prev_close": 155.01,
+   "day": "2026-12-16"
   },
   {
    "symbol": "EWY",
    "name": "Korea (EWY, USD terms)",
-   "price": 119.32,
-   "change_pct": -2.917,
-   "prev_close": 122.9051,
-   "day": "2026-12-15"
+   "price": 123.53,
+   "change_pct": 3.5283,
+   "prev_close": 119.32,
+   "day": "2026-12-16"
   },
   {
    "symbol": "TLT",
    "name": "Long Treasuries",
-   "price": 82.33,
-   "change_pct": -0.0121,
-   "prev_close": 82.34,
-   "day": "2026-12-15"
+   "price": 81.64,
+   "change_pct": -0.8381,
+   "prev_close": 82.33,
+   "day": "2026-12-16"
   },
   {
    "symbol": "UUP",
    "name": "US dollar index",
-   "price": 30.26,
-   "change_pct": -0.132,
-   "prev_close": 30.3,
-   "day": "2026-12-15"
+   "price": 30.5,
+   "change_pct": 0.7931,
+   "prev_close": 30.26,
+   "day": "2026-12-16"
   }
  ]
 }

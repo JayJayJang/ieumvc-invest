@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-22",
+  "headline": {
+   "en": "Monday's KOSPI jumped 2.72% to 5,290.34 on ₩1.30tn of institutional buying, led by Hyundai Motor (+15.23%) and Samsung Electronics (+4.21%), while foreigners sold for a twelfth straight session; the won firmed 5.7 to 1,332.4. The Kosdaq rose 1.64% to 759.19. Large healthcare was left out: Celltrion fell 1.89% and Samsung Biologics 0.87%, though HLB gained 5.25% and genomics and diagnostics names hit the daily limit. New York rose for a fourth day (S&P 500 +0.66% to 7,349.16) as the 10-year par yield climbed back to 5.02%; XBI slipped 0.20%. The rates nail goes dark — 0 of 3 — only because the yield 60 sessions ago was higher still, at 5.11%. The biotech gate stays closed.",
+   "kr": "월요일 코스피는 기관이 1조3,000억 원가량을 쓸어 담으며 2.72% 급등한 5,290.34로 마감했다. 현대차(+15.23%)와 삼성전자(+4.21%)가 앞장섰지만 외국인은 12거래일 연속 순매도. 원/달러는 5.7원 내린 1,332.4원, 코스닥은 1.64% 오른 759.19다. 대형 헬스케어는 랠리에서 소외됐다. 셀트리온 −1.89%, 삼성바이오로직스 −0.87%. 반면 HLB는 5.25% 올랐고 유전체·진단주에선 상한가가 쏟아졌다. 뉴욕은 나흘째 상승(S&P 500 +0.66% 7,349.16)했으나 10년물 par 금리가 5.02%로 다시 5%를 넘었고 XBI는 0.20% 내렸다. 금리 지표는 소등돼 0/3이 됐지만, 비교 시점인 60거래일 전 금리가 5.11%로 더 높았던 덕일 뿐이다. 바이오 게이트는 닫힘 유지."
+  },
+  "regime": {
+   "en": "TRANSITION — leaning risk-off: equities rose again and no nail is lit, but only on a higher base; the 10-year is back above 5%, a January hike is 85% priced and foreigners sold the KOSPI for a twelfth session",
+   "kr": "TRANSITION — 위험회피 쪽으로 기울어짐. 주가는 더 올랐고 점등된 지표도 없지만 기저효과 덕이다. 10년물은 다시 5%대, 1월 인상 확률은 85%, 외국인 코스피 매도는 12거래일째"
+  },
+  "nails": null
+ },
+ {
   "date": "2026-12-21",
   "headline": {
    "en": "Friday's KOSPI slipped 0.06% to 5,150.48 as foreigners sold for an eleventh straight session (−₩610.4bn per MTN) and institutions bought again; the won firmed 6.7 to 1,338.1. The Kosdaq rose 0.47% to 746.92, and the beaten-down biotech names bounced — ABL Bio +8.68% on 1.9× volume and institutional buying, HLB +3.76%, Alteogen +2.59% — while Samsung Biologics fell 1.99% on 1.5× volume. The Bank of Japan raised its rate 25bp to 1.50% on a 7–2 vote. New York rose for a third day (S&P 500 +1.46% to 7,301.33, Nasdaq +1.92%), but Micron fell 6.22% on its guide, healthcare was the weakest sector and XBI lost 1.30%. The 10-year par yield held at 4.98%, still above its level 60 sessions ago: the rates nail stays lit and the gate stays closed.",

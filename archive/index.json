@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-23",
+  "headline": {
+   "en": "Tuesday's KOSPI gave back most of Monday's jump, falling 2.21% to 5,173.41 after the US Congress cleared a tighter chip-export bill: SK hynix lost 5.21%, Samsung Electronics 3.61%, and foreigners sold ₩1.13tn, a thirteenth straight session. The Kosdaq fell 1.97% to 744.27 and the won weakened 6.9 to 1,339.3. Large healthcare went the other way on a US biosimilar bill: Samsung Epis Holdings +14.16%, Samsung Biologics +2.93%, Celltrion +2.89%. New York ended a four-day rally (S&P 500 −0.42% to 7,318.07; Nvidia −4.60%), XBI fell 1.66% and Brent jumped 3.6% to $93.90. The 10-year held at 5.02%, and the nails stay at 0 of 3 on a high base. US PCE is due tonight. The biotech gate stays closed.",
+   "kr": "화요일 코스피는 2.21% 내린 5,173.41로 월요일 상승분을 대부분 반납했다. 미 의회가 대중 반도체 수출통제 강화법을 통과시키자 SK하이닉스가 5.21%, 삼성전자가 3.61% 밀렸고 외국인은 1조1,300억 원을 팔아 13거래일 연속 순매도했다. 코스닥은 1.97% 내린 744.27, 원/달러는 6.9원 오른 1,339.3원. 대형 헬스케어는 반대로 움직였다. 미국 바이오시밀러 규제 완화 법안에 삼성에피스홀딩스 +14.16%, 삼성바이오로직스 +2.93%, 셀트리온 +2.89%. 뉴욕은 나흘 랠리를 끝냈고(S&P 500 −0.42% 7,318.07, 엔비디아 −4.60%) XBI는 1.66% 하락, 브렌트유는 3.6% 뛴 $93.90. 10년물은 5.02%로 제자리이고 3대 지표는 높은 기저 덕에 0/3을 유지했다. 오늘 밤 미국 PCE가 나온다. 바이오 게이트는 닫힘 유지."
+  },
+  "regime": {
+   "en": "TRANSITION — leaning risk-off: no nail is lit, but the 10-year is stuck above 5%, oil has risen five sessions running, chips have a new policy problem and foreigners sold the KOSPI for a thirteenth session",
+   "kr": "TRANSITION — 위험회피 쪽으로 기울어짐. 점등된 지표는 없지만 10년물은 5%대에 머물고 유가는 닷새째 올랐다. 반도체에는 새 정책 악재가 붙었고 외국인 코스피 매도는 13거래일째"
+  },
+  "nails": null
+ },
+ {
   "date": "2026-12-22",
   "headline": {
    "en": "Monday's KOSPI jumped 2.72% to 5,290.34 on ₩1.30tn of institutional buying, led by Hyundai Motor (+15.23%) and Samsung Electronics (+4.21%), while foreigners sold for a twelfth straight session; the won firmed 5.7 to 1,332.4. The Kosdaq rose 1.64% to 759.19. Large healthcare was left out: Celltrion fell 1.89% and Samsung Biologics 0.87%, though HLB gained 5.25% and genomics and diagnostics names hit the daily limit. New York rose for a fourth day (S&P 500 +0.66% to 7,349.16) as the 10-year par yield climbed back to 5.02%; XBI slipped 0.20%. The rates nail goes dark — 0 of 3 — only because the yield 60 sessions ago was higher still, at 5.11%. The biotech gate stays closed.",

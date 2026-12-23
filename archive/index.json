@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-24",
+  "headline": {
+   "en": "Foreigners stopped selling the KOSPI after thirteen sessions, but only just: Daum's KRX feed shows +₩20.6bn. Institutions did the lifting with ₩956.1bn, and the index rose 0.97% to 5,223.44 after touching 5,312.77. The Kosdaq missed out, down 0.50% to 740.53, and the won was little changed at 1,338.9. In New York the S&P 500 gained 0.82% to 7,378.44 and Nvidia 4.36% after President Trump criticised the chip-export bill and the US and China extended their trade truce to 10 July. Core PCE came in at 3.4%, a three-year high and above forecast, and the 10-year stood at 5.03%. Brent fell 3.5% to $90.65. XBI rose 1.05%, ahead of SPY. Nails stay at 0 of 3. The biotech gate stays closed.",
+   "kr": "외국인이 13거래일 만에 코스피 매도를 멈췄다. 다만 다음 금융 KRX 집계로 순매수는 206억 원에 그쳤고, 지수를 끌어올린 것은 9,561억 원을 산 기관이었다. 코스피는 장중 5,312.77까지 올랐다가 0.97% 상승한 5,223.44에 마감했다. 코스닥은 소외돼 0.50% 내린 740.53, 원/달러는 1,338.9원으로 거의 제자리. 뉴욕에서는 트럼프 대통령이 반도체 수출통제법에 부정적 입장을 밝히고 미·중이 무역휴전을 7월 10일까지 연장하면서 S&P 500이 0.82% 오른 7,378.44, 엔비디아가 4.36% 상승했다. 근원 PCE는 3.4%로 예상을 웃돌며 3년 만의 최고치를 기록했고 10년물은 5.03%. 브렌트유는 3.5% 내린 $90.65. XBI는 1.05% 올라 SPY를 앞섰다. 3대 지표 0/3, 바이오 게이트는 닫힘 유지."
+  },
+  "regime": {
+   "en": "TRANSITION — still leaning risk-off, though with less pressure: oil fell, the trade truce was extended and foreign selling paused, but core PCE hit a three-year high and the 10-year is still above 5%",
+   "kr": "TRANSITION — 여전히 위험회피 쪽이나 압력은 다소 완화. 유가가 내리고 무역휴전이 연장됐으며 외국인 매도도 멈췄지만, 근원 PCE는 3년 만의 최고치이고 10년물은 5%를 웃돈다"
+  },
+  "nails": null
+ },
+ {
   "date": "2026-12-23",
   "headline": {
    "en": "Tuesday's KOSPI gave back most of Monday's jump, falling 2.21% to 5,173.41 after the US Congress cleared a tighter chip-export bill: SK hynix lost 5.21%, Samsung Electronics 3.61%, and foreigners sold ₩1.13tn, a thirteenth straight session. The Kosdaq fell 1.97% to 744.27 and the won weakened 6.9 to 1,339.3. Large healthcare went the other way on a US biosimilar bill: Samsung Epis Holdings +14.16%, Samsung Biologics +2.93%, Celltrion +2.89%. New York ended a four-day rally (S&P 500 −0.42% to 7,318.07; Nvidia −4.60%), XBI fell 1.66% and Brent jumped 3.6% to $93.90. The 10-year held at 5.02%, and the nails stay at 0 of 3 on a high base. US PCE is due tonight. The biotech gate stays closed.",

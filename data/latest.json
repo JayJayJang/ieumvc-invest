@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24T11:52+09:00",
+ "as_of": "2026-12-25T11:42+09:00",
  "source": "Alpha Vantage \u2014 FRED 10Y CMT (daily), FX daily USD/KRW, EIA Brent (daily), end-of-day quotes; fetched by the workflow",
  "series": {
   "ust10y": {
@@ -1053,10 +1053,6 @@
    "unit": "KRW",
    "points": [
     {
-     "date": "2026-08-06",
-     "value": 1422.89
-    },
-    {
      "date": "2026-08-07",
      "value": 1407.48
     },
@@ -1451,6 +1447,10 @@
     {
      "date": "2026-12-23",
      "value": 1337.55
+    },
+    {
+     "date": "2026-12-24",
+     "value": 1333.45
     }
    ]
   },
@@ -2505,42 +2505,42 @@
   {
    "symbol": "SPY",
    "name": "S&P 500 (US beta)",
-   "price": 734.44,
-   "change_pct": 0.7877,
-   "prev_close": 728.7,
-   "day": "2026-12-23"
+   "price": 740.23,
+   "change_pct": 0.7884,
+   "prev_close": 734.44,
+   "day": "2026-12-24"
   },
   {
    "symbol": "XBI",
    "name": "US biotech (XBI)",
    "price": 157.14,
-   "change_pct": 1.0547,
-   "prev_close": 155.5,
-   "day": "2026-12-23"
+   "change_pct": 0.0,
+   "prev_close": 157.14,
+   "day": "2026-12-24"
   },
   {
    "symbol": "EWY",
    "name": "Korea (EWY, USD terms)",
-   "price": 127.34,
-   "change_pct": 2.1908,
-   "prev_close": 124.61,
-   "day": "2026-12-23"
+   "price": 126.69,
+   "change_pct": -0.5104,
+   "prev_close": 127.34,
+   "day": "2026-12-24"
   },
   {
    "symbol": "TLT",
    "name": "Long Treasuries",
-   "price": 79.89,
-   "change_pct": 0.0125,
-   "prev_close": 79.88,
-   "day": "2026-12-23"
+   "price": 79.67,
+   "change_pct": -0.2754,
+   "prev_close": 79.89,
+   "day": "2026-12-24"
   },
   {
    "symbol": "UUP",
    "name": "US dollar index",
-   "price": 29.75,
-   "change_pct": 0.2358,
-   "prev_close": 29.68,
-   "day": "2026-12-23"
+   "price": 29.68,
+   "change_pct": -0.2353,
+   "prev_close": 29.75,
+   "day": "2026-12-24"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25T11:42+09:00",
+ "as_of": "2026-12-28T11:17+09:00",
  "source": "Alpha Vantage \u2014 FRED 10Y CMT (daily), FX daily USD/KRW, EIA Brent (daily), end-of-day quotes; fetched by the workflow",
  "series": {
   "ust10y": {
@@ -1053,10 +1053,6 @@
    "unit": "KRW",
    "points": [
     {
-     "date": "2026-08-07",
-     "value": 1407.48
-    },
-    {
      "date": "2026-08-10",
      "value": 1417.51
     },
@@ -1451,6 +1447,10 @@
     {
      "date": "2026-12-24",
      "value": 1333.45
+    },
+    {
+     "date": "2026-12-25",
+     "value": 1332.8
     }
    ]
   },
